@@ -151,8 +151,9 @@ async function sendStatusEmail(toEmailOrOptions, teamNameParam, statusParam, rea
   teamName = (teamName || 'Team').toString().trim();
 
   const isVerified = status === 'Verified';
-  const logoUrl = 'https://meusgghusvczisotyzoc.supabase.co/storage/v1/object/public/receipts/codeverse_logo.png';
-  const waLink = 'https://chat.whatsapp.com/EEqc2L4goWxAVMKDfLyXFL?s=cl&p=a&iam=2';
+  const supabaseBase = (process.env.SUPABASE_URL || 'https://wfsqmpybsialrhmhzwtu.supabase.co').replace(/\/+$/, '');
+  const logoUrl = `${supabaseBase}/storage/v1/object/public/receipts/codeverse_logo.png`;
+  const waLink = 'https://chat.whatsapp.com/GVSCtpmwwMbFdqoUcWS4OR';
 
   const statusBg = isVerified ? '#ecfdf5' : '#fef2f2';
   const statusBorder = isVerified ? '#a7f3d0' : '#fca5a5';

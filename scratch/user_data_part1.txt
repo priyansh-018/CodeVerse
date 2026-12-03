@@ -1,0 +1,655 @@
+CODEVERSE 2.0 — FINAL OFFICIAL PARTICIPANTS REPORT,,,,,
+"Generated on 25/11/2026, 10:46:05 am IST | VIT Bhopal University",,,,,
+,,,,,
+CATEGORY OVERVIEW,,,,,
+Participant Category,Scope / Type,Verified Count,Pending / Unverified,Total in DB,Share (%)
+VIT Hostellers,Campus Residents (Combined Blocks & Girls Hostel),627,14,641,80.5%
+VIT Day Scholars,Local Residents & External PG,71,4,75,9.1%
+External Participants,Non-VIT Institutions & Universities,81,11,92,10.4%
+TOTAL CONFIRMED / AUDITED,Official Check-In Ready,779,29,808,100.0%
+,,,,,
+,,,,,
+HOSTEL BLOCKS BREAKDOWN (VERIFIED PARTICIPANTS),,,,,
+Hostel Block,Description / Scope,Verified Students,Target Worksheet Tab,,
+Block 1,Hostel Block,56,Block 1,,
+Block 2,Hostel Block,42,Block 2,,
+Block 3,Hostel Block,22,Block 3,,
+Block 4,Hostel Block,60,Block 4,,
+Block 5,Hostel Block,48,Block 5,,
+Block 6,Hostel Block,27,Block 6,,
+Block 7,"Block 7 Combined (7, 7A, 7B)",74,Block 7,,
+Block 8,"Block 8 Combined (8, 8A, 8B)",188,Block 8,,
+Girls Block 1,Girls Hostel Block 1,31,Girls Block 1,,
+Girls Block 2,Girls Hostel Block 2,58,Girls Block 2,,
+Special Block,Special / Recreational Block,18,Special Block,,
+Hostel - Unspecified,Block Unspecified / Blank,3,Hostel - Unspecified,,
+TOTAL HOSTELLERS,All Blocks Combined,627,All Hostellers,,
+ALL VIT HOSTELLERS (CONSOLIDATED DIRECTORY) — Total: 627 Participants,,,,,,,,,,,
+S.No,Registration No,Full Name,Role,Hostel Block,Room No,Raw Block Input,Team Name,Team Reg ID,College Email,Phone Number,Status
+1,26MIP10030,Shlok sonawa,Leader,Block 8,123,8B,NEXORA,CV26-TM-11741,shlok.26mip10030@vitbhopal.ac.in,919039173513,VERIFIED
+2,26MIM10258,Saksham Pandey,Member,Block 8,136,8B,NEXORA,CV26-TM-11741,saksham.26mim10258@vitbhopal.ac.in,917987724903,VERIFIED
+3,26MIM10001,Deepak Pal,Member,Block 8,123,8B,NEXORA,CV26-TM-11741,deepak.26mim10001@vitbhopal.ac.in,7084639269,VERIFIED
+4,26MEI10006,Parth Kakasaheb jadhav,Member,Block 8,123,8B,NEXORA,CV26-TM-11741,deepakk70846392@gmail.com,917796554555,VERIFIED
+5,26BCE10410,Satyam Kumar Thakur,Leader,Block 8,032,8A,Axiom 5,CV26-TM-12091,satyam.26bce10410@vitbhopal.ac.in,8178232993,VERIFIED
+6,26MIB10016,Syed Mustafa Husain,Member,Block 8,124,8A,Axiom 5,CV26-TM-12091,syed.26mib10016@vitbhopal.ac.in,8853477332,VERIFIED
+7,26BAI10207,Subodh Kedia,Member,Block 7,515,7B,Axiom 5,CV26-TM-12091,subodh.26bai10207@vitbhopal.ac.in,6387348492,VERIFIED
+8,26BCE10639,Adrita Das,Member,Block 8,034,8A,Axiom 5,CV26-TM-12091,adrita.26bce10639@vitbhopal.ac.in,9332577987,VERIFIED
+9,26BCE10091,Ayushmaan Trivedi,Member,Block 8,117,8A,Axiom 5,CV26-TM-12091,ayushmaan.26bce10091@vitbhopal.ac.in,7307251256,VERIFIED
+10,26BCE10451,SONU YADAV 26BCE10451,Leader,Block 8,A621,BLOCK 8,TEAN TITANS,CV26-TM-12478,sonu.26bce10451@vitbhopal.ac.in,7879278562,VERIFIED
+11,26BCE10075,ARPIT PANDEY,Member,Block 8,A602,BLOCK 8,TEAN TITANS,CV26-TM-12478,arpit.26bce10075@vitbhopal.ac.in,9510118308,VERIFIED
+12,26BAI10327,KUNAL KUMAR,Member,Block 8,A232,BLOCK 8,TEAN TITANS,CV26-TM-12478,kunal26bai10327@vitbhopal.ac.in,8789969346,VERIFIED
+13,26BCE10358,SHIVANSH PRASAD,Member,Block 8,A618,BLOCK 8,TEAN TITANS,CV26-TM-12478,shivansh.26bce10358@vitbhopal.ac.in,8809919265,VERIFIED
+14,25BCE10080,Naman tiwari,Leader,Block 5,A501,Block 5,NyX,CV26-TM-12515,naman.25bce10080@vitbhopal.ac.in,7748941702,VERIFIED
+15,25BCE11435,Aarchie shrivaastava,Member,Block 1,C010,Block 1,NyX,CV26-TM-12515,aarchie.25bce11435@vitbhopal.ac.in,8770107270,VERIFIED
+16,25BCE10120,Moksh berawala,Member,Block 5,A501,Block 5,NyX,CV26-TM-12515,moksh.25bce10120@vitbhopal.ac.in,9518077657,VERIFIED
+17,25BCE10529,Raunak sharma,Member,Block 5,A 003,Block 5,NyX,CV26-TM-12515,raunak.25bce10529@vitbhopal.ac.in,7428284587,VERIFIED
+18,25BCE10010,Shubh thadani,Member,Block 5,A502,Block 5,NyX,CV26-TM-12515,shubh.25bce10010@vitbhopal.ac.in,9084424694,VERIFIED
+19,26BCE11467,Mahi Chandra,Leader,Hostel - Unspecified,—,—,Edgerunners,CV26-TM-12734,mahi.26bce11467@vitbhopal.ac.in,9463877525,VERIFIED
+20,26BMR10031,Saroj Rajpurohit,Member,Hostel - Unspecified,—,—,Edgerunners,CV26-TM-12734,saroj.26bmr10031@vitbhopal.ac.in,9232854389,VERIFIED
+21,26BCE10604,Keshav Kedia,Member,Hostel - Unspecified,—,—,Edgerunners,CV26-TM-12734,keshav.26bce10604@vitbhopal.ac.in,9173535403,VERIFIED
+22,26BAI10095,Rohitashwa Pandey,Leader,Block 8,130,8A,Push and Pray,CV26-TM-13166,rohitashwa.26bai10095@vitbhopal.ac.in,917879602763,VERIFIED
+23,26MEI10007,Priyank Ramesh,Member,Block 8,131,8A,Push and Pray,CV26-TM-13166,priyank.26mei10007@vitbhopal.ac.in,6359934406,VERIFIED
+24,26MIP10055,Om Dilip More,Member,Block 8,130,8A,Push and Pray,CV26-TM-13166,dilip.26mip10055@vitbhopal.ac.in,9420818275,VERIFIED
+25,26BCE10661,Aarav Setia,Leader,Block 8,A609,8-A,404 Found Us,CV26-TM-13202,aarav.26bce10661@vitbhopal.ac.in,9958593838,VERIFIED
+26,26BAI11078,Shyamli gupta,Member,Girls Block 2,D-403,GH-2,404 Found Us,CV26-TM-13202,shyamli.26bai11078@vitbhopal.ac.in,9939643380,VERIFIED
+27,26BAI10321,Pranamya Singh,Member,Block 8,A728,8-A,404 Found Us,CV26-TM-13202,pranamya.26bai10321@vitbhopal.ac.in,9045746894,VERIFIED
+28,26BAI10745,Ishita Mishra,Member,Girls Block 2,A412,GH-2,404 Found Us,CV26-TM-13202,ishita.26bai10745@vitbhopal.ac.in,7439182443,VERIFIED
+29,26BAI10722,Chhavi Kesarwani,Leader,Block 2,D511,Block 2,Array of Sunshine,CV26-TM-13513,chhavi.26bai10722@vitbhopal.ac.in,8115599569,VERIFIED
+30,26BHI10021,Neeti,Member,Block 2,A610,Block 2,Array of Sunshine,CV26-TM-13513,neeti.26bhi10021@vitbhopal.ac.in,8077937144,VERIFIED
+31,26BAI10747,Riya Gade,Member,Block 2,A610,Block 2,Array of Sunshine,CV26-TM-13513,riya.26bai10747@vitbhopal.ac.in,9685842511,VERIFIED
+32,26BAI11028,Pari Misra,Member,Block 2,A306,Block 2,Array of Sunshine,CV26-TM-13513,pari.26bai11028@vitbhopal.ac.in,7275569033,VERIFIED
+33,26BCY10132,Kirti Chaudhary,Member,Block 2,D511,Block 2,Array of Sunshine,CV26-TM-13513,kirti.26bcy10132@vitbhopal.ac.in,9639626724,VERIFIED
+34,26BCE10052,Rakshit Bhardwaj,Leader,Block 8,B022,8A,CodingWolf,CV26-TM-14217,rakshit.26bce10052@vitbhopal.ac.in,+919355415154,VERIFIED
+35,26BCE11320,Dhruv Sen,Member,Block 8,A401,block 8A,CodingWolf,CV26-TM-14217,dhruv.26bce11320@vitbhopal.ac.in,9993892785,VERIFIED
+36,26BCE11375,PRIYANSHU KUMAR AZAD,Leader,Block 8,A032,BLOCK-8A,Byte me,CV26-TM-14328,priyanshu.26bce11375@vitbhopal.ac.in,8709612238,VERIFIED
+37,26BAI10707,PUSHKAR RUNGTA,Member,Block 8,A010,BLOCK-8A,Byte me,CV26-TM-14328,pushkar.26bai10707@vitbhopal.ac.in,8602033504,VERIFIED
+38,26BCE11134,NAKUL RANJAN,Member,Block 8,A010,BLOCK-8A,Byte me,CV26-TM-14328,nakul.26bce11134@vitbhopal.ac.in,8467803304,VERIFIED
+39,26BCE10055,PRANAY SINHA,Member,Block 8,A010,BLOCK-8A,Byte me,CV26-TM-14328,pranay.26bce10055@vitbhopal.ac.in,8016685141,VERIFIED
+40,25BCE10267,Sheersak Saha,Leader,Block 4,B106,Block 4,The Mavericks,CV26-TM-15035,sheersak.25bce10267@vitbhopal.ac.in,9903570197,VERIFIED
+41,25BCE10338,Divyansh Verma,Member,Block 4,A612,Block 4,The Mavericks,CV26-TM-15035,divyansh.25bce10338@vitbhopal.ac.in,7038320642,VERIFIED
+42,25BCE10115,Adit Prasad,Member,Block 4,B106,Block 4,The Mavericks,CV26-TM-15035,adit.25bce10115@vitbhopal.ac.in,8822072766,VERIFIED
+43,25BCY10049,Vidit Agarwal,Leader,Block 4,A404,Block 4,Binary Beast,CV26-TM-16039,vidit.25bcy10049@vitbhopal.ac.in,8910063931,VERIFIED
+44,25BAI11091,Gauri Gupta,Leader,Girls Block 1,A-239,Girls Block 1,AURA,CV26-TM-16979,gauri.25bai11091@vitbhopal.ac.in,+918470811499,VERIFIED
+45,25BAI11053,Nainika kumari,Member,Girls Block 1,337,Girls Block 1,AURA,CV26-TM-16979,nainika.25bai11053@vitbhopal.ac.in,9006201804,VERIFIED
+46,25BAI10307,Shriya Parmar,Member,Girls Block 1,504,Girls Block 1,AURA,CV26-TM-16979,shriya.25bai10307@vitbhopal.ac.in,7638038017,VERIFIED
+47,26BCE11295,Het Ketankumar Patel,Leader,Block 7,304,Block 7A boys,Celestials,CV26-TM-17357,het.26bce11295@vitbhopal.ac.in,7359829796,VERIFIED
+48,26BCE10110,Tanmay Chauhan,Member,Block 7,304,Block 7A boys,Celestials,CV26-TM-17357,tanmay.26bce10110@vitbhopal.ac.in,9981197640,VERIFIED
+49,26BCE10741,Devank Mutreja,Member,Block 7,304,Block 7A,Celestials,CV26-TM-17357,devank.26bce10741@vitbhopal.ac.in,7240228603,VERIFIED
+50,26BCE11178,Atul Verma,Leader,Block 7,A313,Block 7,Eclipse Selene,CV26-TM-18060,atul.26bce11178@vitbhopal.ac.in,9054231846,VERIFIED
+51,26BAC10007,Prince Gohil,Member,Block 7,A313,Block 7 ,Eclipse Selene,CV26-TM-18060,prince.26bac10007@vitbhopal.ac.in,7434072652,VERIFIED
+52,26BAI10508,Utsav Pandey,Member,Block 7,A313,Block 7 ,Eclipse Selene,CV26-TM-18060,utsav.26bai10508@vitbhopal.ac.in,8353983132,VERIFIED
+53,25BCE11297,Atharva Bhargava,Leader,Block 3,A311,3,Neural Knights,CV26-TM-18427,atharva.25bce11297@vitbhopal.ac.in,7223879390,VERIFIED
+54,25BCE11161,Aditya Choudhary,Member,Block 5,A111,5,Neural Knights,CV26-TM-18427,aditya.25bce11161@vitbhopal.ac.in,9625421481,VERIFIED
+55,25BAI11135,Aashutosh Sharma,Member,Block 3,A311,3,Neural Knights,CV26-TM-18427,aashutosh.25bai11135@vitbhopal.ac.in,9205158925,VERIFIED
+56,25BAI11074,Krishna Maheshwari,Member,Block 3,B008,3,Neural Knights,CV26-TM-18427,krishna.25bai11074@vitbhopal.ac.in,9971450768,VERIFIED
+57,24BCE10432,Saksham Agrawal,Leader,Block 6,A307,Block 6,Power Puff Boys,CV26-TM-18428,saksham.24bce10432@vitbhopal.ac.in,8115601731,VERIFIED
+58,24BCE10869,Kayur Sharma,Member,Block 6,A307,Block 6,Power Puff Boys,CV26-TM-18428,kayur.24bce10869@vitbhopal.ac.in,8239529407,VERIFIED
+59,24BSA10241,Uday Bhushan Bafna,Member,Block 6,A307,Block 6,Power Puff Boys,CV26-TM-18428,uday.24bsa10241@vitbhopal.ac.in,7058524422,VERIFIED
+60,25BSA10052,Bhawesh Kumar Gautam,Leader,Block 4,B502,4,ESPADA,CV26-TM-18448,bhawesh.25bsa10052@vitbhopal.ac.in,9691750673,VERIFIED
+61,25BAI11368,Varun Vaish,Member,Block 4,B103,4,ESPADA,CV26-TM-18448,varun.25bai11368@vitbhopal.ac.in,9205498905,VERIFIED
+62,25BSA10188,Munna Babu Ansari,Member,Block 3,B402,3,ESPADA,CV26-TM-18448,munna.25bsa10188@vitbhopal.ac.in,9608297962,VERIFIED
+63,24BAI10094,Piyush Kumar Singh,Leader,Block 1,A628,Block 1,Aryavarta,CV26-TM-18480,piyush.24bai10094@vitbhopal.ac.in,7897485505,VERIFIED
+64,25BCE10021,Khushi Purwar,Member,Girls Block 1,107,Girls Block 1,Aryavarta,CV26-TM-18480,khushi.25bce10021@vitbhopal.ac.in,88890 91106,VERIFIED
+65,25BMR10013,Shekhar Rajput,Member,Block 3,A502,Block 3,Aryavarta,CV26-TM-18480,shekhar.25bmr10013@vitbhopal.ac.in,93027 16618,VERIFIED
+66,24BAI10629,Akash Kumar Pandit,Member,Block 6,A110,Block 6,Aryavarta,CV26-TM-18480,akash.24bai10629@vitbhopal.ac.in,6299640341,VERIFIED
+67,25BCY10204,Siya Dubey,Leader,Block 1,221,Block-1,NextGen Crew,CV26-TM-19408,siya.25bcy10204@vitbhopal.ac.in,9589308693,VERIFIED
+68,25BCY10233,Shivam Gupta,Member,Block 1,A711,Block -1 ,NextGen Crew,CV26-TM-19408,shivam.25bcy10233@vitbhopal.ac.in,9238787734,VERIFIED
+69,25BCY10220,Ranveer Dutta,Member,Block 5,A309,Block -5,NextGen Crew,CV26-TM-19408,ranveer.25bcy10220@vitbhopal.ac.in,6376549494,VERIFIED
+70,26BCE10239,Shubham Kushwaha,Leader,Block 8,B024,Block 8,IRON TITANS,CV26-TM-19923,shubham.26bce10239@vitbhopal.ac.in,7003710057,VERIFIED
+71,26BHI10055,Sumit Chowbey,Member,Block 8,B216,Block 8,IRON TITANS,CV26-TM-19923,sumit.26bhi10055@vitbhopal.ac.in,9905508216,VERIFIED
+72,26BCE11396,Lakshya Patwa,Member,Block 8,B216,Block 8,IRON TITANS,CV26-TM-19923,lakshya.26bce11396@vitbhopal.ac.in,8824700498,VERIFIED
+73,26BHI10111,Mayank Kumar,Member,Block 8,B024,Block 8,IRON TITANS,CV26-TM-19923,mayank.26bhi10111@vitbhopal.ac.in,7358297671,VERIFIED
+74,26BCE11231,RAGHURAJ PRATAP SINGH 26BCE11231,Member,Block 8,B216,Block 8,IRON TITANS,CV26-TM-19923,raghuraj.26bce11231@vitbhopal.ac.in,6394509549,VERIFIED
+75,26BCE11333,Abheesht yadav,Leader,Block 7,209,Block 7b,team Malloc,CV26-TM-20060,abheesht.26bce11333@vitbhopal.ac.in,8737090047,VERIFIED
+76,26BCE11616,Arpita mittal,Member,Girls Block 2,411,Girls block 2,team Malloc,CV26-TM-20060,arpita.26bce11616@vitbhopal.ac.in,8144623436,VERIFIED
+77,26BCE11557,Anshika singh,Member,Girls Block 2,312,Girls block 2,team Malloc,CV26-TM-20060,anshika.26bce11557@vitbhopal.ac.in,8219778979,VERIFIED
+78,26BCE10708,Chirag Gautam,Leader,Block 7,A312,Block 7,A/C DEV'S,CV26-TM-20351,chirag.26bce10708@vitbhopal.ac.in,9625572581,VERIFIED
+79,26BCE11198,Avikam Gupta,Member,Block 7,A312,Block 7,A/C DEV'S,CV26-TM-20351,avikam.26bce11198@vitbhopal.ac.in,8317009207,VERIFIED
+80,26BCE10582,Gyan Anand kaknani,Member,Block 8,619,Block 8,A/C DEV'S,CV26-TM-20351,gyan.26bce10582@vitbhopal.ac.in,9588692679,VERIFIED
+81,26BCE10725,Harshit Sharma,Member,Block 7,A310,Block 7,A/C DEV'S,CV26-TM-20351,harshit.26bce10725@vitbhopal.ac.in,8618366350,VERIFIED
+82,26BCE10399,Sarmita Sutradhar,Leader,Girls Block 2,F504,Girls Block 2,Hack-the-verse,CV26-TM-20434,sarmita.26bce10399@vitbhopal.ac.in,8158099667,VERIFIED
+83,26BCE10226,Tejus Bisen,Member,Block 8,112,Block 8A,Hack-the-verse,CV26-TM-20434,tejus.26bce10226@vitbhopal.ac.in,7354667120,VERIFIED
+84,26BAI10772,Chaitanya Mehta,Member,Block 8,112,Block 8A,Hack-the-verse,CV26-TM-20434,chaitanya.26bai10772@vitbhopal.ac.in,8602169079,VERIFIED
+85,25MIM10100,Kumar Harshvardhan,Leader,Block 4,B306,Block 4,The Debuggers,CV26-TM-20944,kumar.25mim10100@vitbhopal.ac.in,9625191021,VERIFIED
+86,25BCE10507,Arhat Devendra Ingle,Member,Block 1,A423,Block1,The Debuggers,CV26-TM-20944,arhat.25bce10507@vitbhopal.ac.in,91723 66392,VERIFIED
+87,25BAI10915,Ankit Sen,Member,Block 3,A104,Block3,The Debuggers,CV26-TM-20944,ankit.25bai10915@vitbhopal.ac.in,62075 40815,VERIFIED
+88,25BAI10534,Nitish Sharma,Member,Block 4,A603,Block4,The Debuggers,CV26-TM-20944,nitish.25bai10534@vitbhopal.ac.in,79820 96615,VERIFIED
+89,26BCE10938,Navya Manglik,Leader,Girls Block 2,B404,Girls Block 2 ,CodeBlooded,CV26-TM-21296,navya.26bce10938@vitbhopal.ac.in,+919958702264,VERIFIED
+90,26BAI10524,Chandan Sahoo,Member,Block 8,A403,Block 8A,CodeBlooded,CV26-TM-21296,chandan.26bai10524@vitbhopal.ac.in,+91 73075 66916,VERIFIED
+91,26BAI10211,Ananya Tiwari,Member,Girls Block 2,A402,Girls Block 2,CodeBlooded,CV26-TM-21296,ananya.26bai10211@vitbhopal.ac.in,+91 91086 13919,VERIFIED
+92,26BAI10778,Divyanshi Singh,Member,Girls Block 2,B411,Girls Block 2 ,CodeBlooded,CV26-TM-21296,divyanshi.26bai10778@vitbhopal.ac.in,+91 9208110966,VERIFIED
+93,26BAI10022,Aryan Gupta,Leader,Block 8,A520,8A,Dark Syntax,CV26-TM-21901,aryan.26bai10022@vitbhopal.ac.in,7990551536,VERIFIED
+94,26BAI10404,Pratyush Bhingare,Member,Block 8,A434,8A,Dark Syntax,CV26-TM-21901,pratyush.26bai10404@vitbhopal.ac.in,8806648406,VERIFIED
+95,26BCY10083,Prasham Paliwal,Leader,Block 8,009,Block 8-B,The watchers,CV26-TM-22082,prasham.26bcy10083@vitbhopal.ac.in,7772900455,VERIFIED
+96,26BAI10008,Sejal,Member,Girls Block 2,503,Girls Block 2-B,The watchers,CV26-TM-22082,sejal.26bai10008@vitbhopal.ac.in,8168541735,VERIFIED
+97,26BHI10132,Divya Singh,Member,Girls Block 2,404,Girls Block 2-D,The watchers,CV26-TM-22082,divya.26bhi10132@vitbhopal.ac.in,7457892554,VERIFIED
+98,26BAI10727,Shourya Vardhan Singh,Member,Block 8,021,Block 8-B,The watchers,CV26-TM-22082,shourya.26bai10727@vitbhopal.ac.in,8349699714,VERIFIED
+99,26BAI10487,Abhyudaya Singh,Leader,Block 8,635,8A,Logtor,CV26-TM-22242,abhyudaya.26bai10487@vitbhopal.ac.in,8467966383,VERIFIED
+100,26BAI10903,Aviraj bhardwaj,Member,Block 8,731,8,Logtor,CV26-TM-22242,aviraj.26bai10903@vitbhopal.ac.in,8433201852,VERIFIED
+101,26BCE11262,Anivarsh Singh,Member,Block 8,710,8A,Logtor,CV26-TM-22242,anivarsh.26bce11262@vitbhopal.ac.in,6306403566,VERIFIED
+102,26BAI10580,Aaryaan verma,Leader,Block 8,A112,Block 8,PHANTOM BYTES,CV26-TM-22561,aaryaan.26bai10580@vitbhopal.ac.in,9893231766,VERIFIED
+103,26BAI10087,Neha jaiswal,Member,Block 2,B507,Block 2,PHANTOM BYTES,CV26-TM-22561,neha.26bai10087@vitbhopal.ac.in,7811953408,VERIFIED
+104,26BCE11626,Prateek kumar upadhyay,Member,Block 8,B309,Block 8,PHANTOM BYTES,CV26-TM-22561,prateek.26bce11626@vitbhopal.ac.in,8169809641,VERIFIED
+105,25BCE10909,DAKSH SIROHI,Leader,Block 3,A604,Block 3,Vortex,CV26-TM-23051,daksh.25bce10909@vitbhopal.ac.in,8630857953,VERIFIED
+106,25MIM10010,DEVENDRA TRIPATHI,Member,Block 1,A433,Block 1,Vortex,CV26-TM-23051,devendra.25mim10010@vitbhopal.ac.in,7753936104,VERIFIED
+107,25BCE10954,AVIRAL VERMA,Member,Block 1,A723,Block 1,Vortex,CV26-TM-23051,aviral.25bce10954@vitbhopal.ac.in,9760422980,VERIFIED
+108,25MIM10071,VARUN KUMAR,Member,Block 1,A433,Block 1,Vortex,CV26-TM-23051,varun.25mim10071@vitbhopal.ac.in,9588716767,VERIFIED
+109,26BCE10506,Radhika Garg,Leader,Girls Block 2,B410,Girls hostel block 2 ,KRYPTOS,CV26-TM-23337,radhika.26bce10506@vitbhopal.ac.in,8529728913,VERIFIED
+110,26BCE11374,Kartik Goyal,Member,Block 7,Room No. A701,Block 7A,KRYPTOS,CV26-TM-23337,kartik.26bce11374@vitbhopal.ac.in,97173 65579,VERIFIED
+111,26BCE10948,Satyam,Member,Block 7,A109,Boys hostel block 7A,KRYPTOS,CV26-TM-23337,satyam.26bce10948@vitbhopal.ac.in,9153088612,VERIFIED
+112,26BCE10953,Sakshi Tiwari,Member,Girls Block 2,B606,Girls hostel block 2,KRYPTOS,CV26-TM-23337,sakshi.26bc210953@vitbhopal.ac.in,7440222990,VERIFIED
+113,26BCE11024,Ojasvi Tomar,Member,Girls Block 2,B404,Girls Block 2,KRYPTOS,CV26-TM-23337,ojasvi.26bce11024@vitbhopal.ac.in,9219663851,VERIFIED
+114,26BAI10419,Suryansh Pandey,Leader,Block 7,316,Block 7A,Trio of Variables,CV26-TM-23527,suryansh.26bai10419@vitbhopal.ac.in,9452195971,VERIFIED
+115,26BAI10060,Hardik Sharma,Member,Block 7,115,Block 7B,Trio of Variables,CV26-TM-23527,hardik.26bai10060@vitbhopal.ac.in,9828640383,VERIFIED
+116,26BCE10272,Ansh Pathak,Member,Block 7,316,Block 7A,Trio of Variables,CV26-TM-23527,ansh.26bce10272@vitbhopal.ac.in,7489710376,VERIFIED
+117,26BAI10664,Ayush Meena,Member,Block 7,316,Block 7A,Trio of Variables,CV26-TM-23527,ayush.26bai10664@vitbhopal.ac.in,7424849478,VERIFIED
+118,25BCE10106,Parth Chouhan,Leader,Block 4,B-106,Block 4,Team Rocket,CV26-TM-23874,parth.25bce10106@vitbhopal.ac.in,9755530352,VERIFIED
+119,25BCE10256,Pragyan Sinha,Member,Block 4,B-105,Block 4,Team Rocket,CV26-TM-23874,pragyan.25bce10256@vitbhopal.ac.in,8016847240,VERIFIED
+120,25BCE10337,Harshit Mohta,Member,Block 4,B-204,Block- 4,Team Rocket,CV26-TM-23874,harshit.25bce10337@vitbhopal.ac.in,7003405870,VERIFIED
+121,25BCE10259,Spandan Dhage,Member,Block 4,B-204,Block- 4,Team Rocket,CV26-TM-23874,dhage.25bce10259@vitbhopal.ac.in,9579884307,VERIFIED
+122,10BAI10873,Priyanshi Dubey,Leader,Block 2,C412,Block 2 ,Phantom,CV26-TM-24106,priyanshi.26bai10873@vitbhopal.ac.in,9277023209,VERIFIED
+123,26BCE10298,Smile Ray,Member,Block 8,218,Block 8B,Phantom,CV26-TM-24106,smile.26bce10298@vitbhopal.ac.in,07217299532,VERIFIED
+124,25BCE10009,ADARSH KUMAR YADAV,Leader,Block 3,A305,Block 3,HARDCODERS,CV26-TM-24148,adarsh.25bce10009@vitbhopal.ac.in,8423494464,VERIFIED
+125,25BCE11137,TANISH,Member,Block 4,A710,Block 4,HARDCODERS,CV26-TM-24148,tanish.25bce11137@vitbhopal.ac.in,9214770868,VERIFIED
+126,25BCE11055,SAKET SINGH,Member,Block 3,A411,Block 3,HARDCODERS,CV26-TM-24148,saket.25bce11055@vitbhopal.ac.in,7393941579,VERIFIED
+127,25BCE10908,HARSH KUMAR,Member,Block 4,A710,Block 4,HARDCODERS,CV26-TM-24148,harsh.25bce10908@vitbhopal.ac.in,9696932780,VERIFIED
+128,25BHI10098,SWAPNIL BASU,Member,Block 4,A710,Block 4,HARDCODERS,CV26-TM-24148,swapnil.25bhi10098@vitbhopal.ac.in,9330387599,VERIFIED
+129,25BAI11188,Pankaj Yadav,Leader,Block 4,B013,Boys block 4,Byte Brigade,CV26-TM-24982,pankaj.25bai11188@vitbhopal.ac.in,9243167219,VERIFIED
+130,25BAI10553,Avika Gour,Member,Special Block,204,Special Block,Byte Brigade,CV26-TM-24982,avika.25bai10553@vitbhopal.ac.in,7723060149,VERIFIED
+131,25MIM10104,Khushboo Vinod Patil,Member,Special Block,204,Special Block ,Byte Brigade,CV26-TM-24982,khushboo.25mim10104@vitbhopal.ac.in,7022490714,VERIFIED
+132,25BAI11211,Aditya Singh,Member,Block 1,A438,Boys block 1,Byte Brigade,CV26-TM-24982,aditya.25bai11211@vitbhopal.ac.in,9305552314,VERIFIED
+133,25BAI10468,Bhupendra Singh,Member,Block 4,A403,Boys Block 4,Byte Brigade,CV26-TM-24982,bhupendra.25bai10468@vitbhopal.ac.in,8279739144,VERIFIED
+134,25MIP10077,Shreya Tiwari,Leader,Girls Block 1,272,block 1 Girls Hostel,Code&Coffee,CV26-TM-25082,shreya.25mip10077@vitbhopal.ac.in,8619446823,VERIFIED
+135,25MIP10063,Piyush Varshney,Member,Block 5,B305,boys hostel block 5,Code&Coffee,CV26-TM-25082,piyush.25mip10063@vitbhopal.ac.in,7859950876,VERIFIED
+136,25MIP10047,Naincy,Member,Girls Block 1,272,girls hostel block 1,Code&Coffee,CV26-TM-25082,naincy.25mip10047@vitbhopal.ac.in,8979111609,VERIFIED
+137,24BCE11523,Vaibhav pandey,Leader,Block 6,C301,Block 6,COMET,CV26-TM-25191,vaibhav.24bce11523@vitbhopal.ac.in,7505362329,VERIFIED
+138,24BSA10161,Shresth bhargava,Member,Block 6,C301,Block 6,COMET,CV26-TM-25191,shresth.24bsa10161@vitbhopal.ac.in,8750032764,VERIFIED
+139,24BCG10092,Aman kumar prabhat,Member,Block 6,C301,Block 6,COMET,CV26-TM-25191,aman.24bcg10092@vitbhopal.ac.in,8448106779,VERIFIED
+140,26BCE10590,Varchasv Panwar,Leader,Block 8,A301,Block 8,Pixel Pirates,CV26-TM-25221,varchasv.26bce10590@vitbhopal.ac.in,8679872276,VERIFIED
+141,26BAI11108,Shreyash Pritam,Member,Block 8,A008,Block 8,Pixel Pirates,CV26-TM-25221,shreyash.26bai11108@vitbhopal.ac.in,9031289777,VERIFIED
+142,26BAI11038,Shrestha Singh,Member,Block 8,A013,Block 8,Pixel Pirates,CV26-TM-25221,shrestha.26bai11038@vitbhopal.ac.in,6268660563,VERIFIED
+143,26BAI10767,Pranshu Sinha,Member,Block 8,A301,Block 8,Pixel Pirates,CV26-TM-25221,pranshu.26bai10767@vitbhopal.ac.in,8329547064,VERIFIED
+144,26BCE10556,Aman Dwivedi,Member,Block 8,A219,Block 8,Pixel Pirates,CV26-TM-25221,aman.26bce10556@vitbhopal.ac.in,8770687615,VERIFIED
+145,26BCE10931,BHAVYA BHARDWAJ,Leader,Block 8,616,hostel 8A,cbz,CV26-TM-25750,bhavya.26bce10931@vitbhopal.ac.in,9650209928,VERIFIED
+146,26BAI10983,Lakshya,Member,Block 8,615,8A,cbz,CV26-TM-25750,lakshya.26bai10983@vitbhopal.ac.in,9821138003,VERIFIED
+147,26BCE11739,Dushyant,Member,Block 8,615,8A,cbz,CV26-TM-25750,dushyant.26bce11739@vitbhopal.ac.in,9027707345,VERIFIED
+148,26BAI10909,Raghavendra Jaiwar,Member,Block 8,616,8A,cbz,CV26-TM-25750,raghavendra.26bai10909@vitbhopal.ac.in,7067020626,VERIFIED
+149,25BAI10930,Nikhil Agarwal,Leader,Block 4,B508,Block 4,Team DyslexicCoders,CV26-TM-26383,nikhil.25bai10930@vitbhopal.ac.in,9695934120,VERIFIED
+150,25BAI10925,Keshav Soni,Member,Block 4,B508,Block 4 ,Team DyslexicCoders,CV26-TM-26383,keshav.25bai10925@vitbhopal.ac.in,80775 43246,keshav.25bai10925@vitbhopal.ac.in
+151,26BAI10116,Vaishnavi karnwal,Leader,Girls Block 2,H504,Girls block 2,Zero page,CV26-TM-26949,vaishnavikarnwal.26bai10116@vitbhopal.ac.in,8266988872,VERIFIED
+152,26BCE11289,Archisha,Member,Girls Block 2,A312,Girls block 2,Zero page,CV26-TM-26949,archisha.26bce11289@vitbhopal.ac.in,9717035398,VERIFIED
+153,26BCE11043,Punam,Member,Girls Block 2,G502,Girls block 2,Zero page,CV26-TM-26949,punam.26bce11043@vitbhopal.ac.in,9056999739,VERIFIED
+154,26BAI10138,sonakshi kushwaha,Member,Girls Block 2,A312,girls block 2,Zero page,CV26-TM-26949,sonakshi.26bai10138@vitbhopal.ac.in,6394260459,VERIFIED
+155,26BAI10930,mayank singhal,Leader,Block 8,A338,Block 8A,hackverse,CV26-TM-27982,mayank.26bai10930@vitbhopal.ac.in,9258801590,VERIFIED
+156,26BCE11600,anant pandey,Member,Block 8,A337,Block 8A,hackverse,CV26-TM-27982,anant.26bce11600@vitbhopal.ac.in,09329764114,VERIFIED
+157,26BHI10035,isha singh,Member,Girls Block 2,511,GH2,hackverse,CV26-TM-27982,isha.26bhi10035@vitbhopal.ac.in,6265199850,VERIFIED
+158,26BAI10525,navya srivastava,Member,Block 2,E 602,Block 2,hackverse,CV26-TM-27982,navya.26bai10525@vitbhopal.ac.in,8858187777,VERIFIED
+159,26BCE10367,Shashwat Shaurya,Leader,Block 7,A-211,Block 7,Cyber Titans,CV26-TM-28293,shashwat.26bce10367@vitbhopal.ac.in,8699507401,VERIFIED
+160,26BCE11252,Vaibhav Tripathi,Member,Block 7,717,Block 7B,Cyber Titans,CV26-TM-28293,vaibhav.26bce11252@vitbhopal.ac.in,7999844103,VERIFIED
+161,26BCE10303,Prerak Kailash Dwivedi,Member,Block 7,701,Block 7B,Cyber Titans,CV26-TM-28293,prerak.26bce10303@vitbhopal.ac.in,8693066218,VERIFIED
+162,26BCE11049,Jay Agarwal,Member,Block 7,515,Block 7B,Cyber Titans,CV26-TM-28293,jay.26bce11049@vitbhopal.ac.in,9827295610,VERIFIED
+163,26BCE10364,Saikat Kundu,Member,Block 7,211,Block 7A,Cyber Titans,CV26-TM-28293,saikat.26bce10364@vitbhopal.ac.in,7908873213,VERIFIED
+164,25BCE10881,Hansil Patel,Leader,Block 3,A109,Block 3,Cold Start,CV26-TM-28614,hansil.25bce10881@vitbhopal.ac.in,6353791798,VERIFIED
+165,25BAI10120,Vaishnavi Yadav,Member,Block 1,A-273,Block 1,Cold Start,CV26-TM-28614,vaishnavi.25bai10120@vitbhopal.ac.in,9244937039,VERIFIED
+166,25MEI10001,Togarcheti venkata sai Karthikeya,Member,Block 3,A-109,Block 3,Cold Start,CV26-TM-28614,togarcheti.25mei10001@vitbhopal.ac.in,7032754307,VERIFIED
+167,25BAI11564,Pihu Singh,Member,Block 1,A-452,Block 1,Cold Start,CV26-TM-28614,pihu.25bai11564@vitbhopal.ac.in,9623191261,VERIFIED
+168,25BAI11480,Prathamesh,Member,Block 5,B-302,Block 5,Cold Start,CV26-TM-28614,prathamesh.25bai11480@vitbhopal.ac.in,7905607706,VERIFIED
+169,25BAI11372,Hafizur Rahman,Leader,Block 1,A412,Block 1,Peri Peri,CV26-TM-29386,hafizur.25bai11372@vitbhopal.ac.in,8761033893,VERIFIED
+170,25BAI10513,Anishka Narang,Member,Girls Block 1,124,Girls Block 1,Peri Peri,CV26-TM-29386,anishka.25bai10513@vitbhopal.ac.in,8882692320,VERIFIED
+171,25BCE11172,Mohd Wasil Azmi,Member,Block 1,412,Block 1,Peri Peri,CV26-TM-29386,mohd.25bce11172@vitbhopal.ac.in,9651852063,VERIFIED
+172,25BAI10991,Shivam Kumar Shah,Member,Block 1,425,Block 1,Peri Peri,CV26-TM-29386,shivam.25bai10991@vitbhopal.ac.in,7974131714,VERIFIED
+173,25BAS10088,Anubhaw Anand Singh,Member,Block 1,421,Block 1,Peri Peri,CV26-TM-29386,anubhaw.25bas10088@vitbhopal.ac.in,8240111698,VERIFIED
+174,25BHI10018,Shalini Pal,Leader,Block 1,114,Block 1,SI UNIT,CV26-TM-29617,shalini.25bhi10018@vitbhopal.ac.in,9979175015,VERIFIED
+175,25BOE10143,Indrayudh Paul,Member,Block 4,A602,4,SI UNIT,CV26-TM-29617,indrayudh.25boe10143@vitbhopal.ac.in,6289992508,VERIFIED
+176,25BCE10865,Chinmay Kumar,Leader,Block 5,B202,Block 5,Three Hackateers One Glitch,CV26-TM-31674,chinmay.25bce10865@vitbhopal.ac.in,9835147900,VERIFIED
+177,25BAI10792,Md. Farhan Ali,Member,Block 5,B202,Block 5,Three Hackateers One Glitch,CV26-TM-31674,farhan.25bai10792@vitbhopal.ac.in,8653316203,VERIFIED
+178,25BCE10924,Shivansh Gupta,Member,Block 5,B202,Block 5,Three Hackateers One Glitch,CV26-TM-31674,shivansh.25bce10924@vitbhopal.ac.in,8965016187,VERIFIED
+179,26BAI10311,Supriyam Kumar,Leader,Block 8,431,8A,Arsol,CV26-TM-32394,supriyam.26bai10311@vitbhopal.ac.in,+919234361616,VERIFIED
+180,26BAI10124,Aryan Sonwane,Member,Block 8,431,8A,Arsol,CV26-TM-32394,aryan.26bai10124@vitbhopal.ac.in,7692087510,VERIFIED
+181,24BCE11503,Suryanshu Singh,Leader,Block 6,B712,Block 6,Team Eminence,CV26-TM-33549,suryanshu.24bce11503@vitbhopal.ac.in,6392883496,VERIFIED
+182,24BEC10139,Priyam Prakash,Member,Block 6,B712,Block 6,Team Eminence,CV26-TM-33549,priyam.24bec10139@vitbhopal.ac.in,6001999078,VERIFIED
+183,24BAI10947,Saqlain Ahmed,Member,Block 6,B214,Block 6,Team Eminence,CV26-TM-33549,ahmed.24bai10947@vitbhopal.ac.in,9555748054,VERIFIED
+184,26BCE10647,Aditya Laxman Patil,Leader,Block 8,A416,8,NOT,CV26-TM-33558,aditya.26bce10647@vitbhopal.ac.in,9699375767,VERIFIED
+185,26BHI10073,Varenya Srivastava,Member,Block 2,A401,2,NOT,CV26-TM-33558,varenya.26bhi10073@vitbhopal.ac.in,7007789577,VERIFIED
+186,26BCE11053,Debarghya Chakraborty,Member,Block 8,A416,8,NOT,CV26-TM-33558,debarghya.26bce11053@vitbhopal.ac.in,9863891284,VERIFIED
+187,26BAI10498,Naman Kartik,Member,Block 8,A420,8,NOT,CV26-TM-33558,naman.26bai10498@vitbhopal.ac.in,7549367391,VERIFIED
+188,26BCE11052,kartik vats,Leader,Block 8,225,8A,trojan,CV26-TM-34059,kartik.26bce11052@vitbhopal.ac.in,9389523164,VERIFIED
+189,26BCE10651,Jyotshna payasi,Member,Girls Block 2,404,GH BLOCK 2 ,trojan,CV26-TM-34059,jyotshna.26bce10651@vitbhopal.ac.in,8210554089,VERIFIED
+190,26BCE11110,Aditya kumar,Member,Block 8,A214,BH BLOCK 8A,trojan,CV26-TM-34059,aditya.26bce11110@vitbhopal.ac.in,9250666049,VERIFIED
+191,26BCE11590,Medhavee tiwari,Member,Girls Block 2,D615,GH BLOCK 2,trojan,CV26-TM-34059,medhavee.26bce11590@vitbhopal.ac.in,8858276889,VERIFIED
+192,26BCE10813,Arth kumar,Member,Block 7,B503,BH BLOCK 7B,trojan,CV26-TM-34059,arth.26bce10813@vitbhopal.ac.in,7037893531,VERIFIED
+193,26BAI10356,Prajal Royzada,Leader,Block 8,219,Block 8A,404 Brain Not Found,CV26-TM-34210,prajal.26bai10356@vitbhopal.ac.in,6264330255,VERIFIED
+194,26BAI10686,Nalin Tiwari,Member,Block 8,023,Block-8A ,404 Brain Not Found,CV26-TM-34210,nalin.26bai10686@vitbhopal.ac.in,8862832696,VERIFIED
+195,26BAI10359,Ishan Trivedi,Member,Block 8,023,Block-8A,404 Brain Not Found,CV26-TM-34210,ishan.26bai10359@vitbhopal.ac.in,9201778599,VERIFIED
+196,26BAI10158,Anshuman Joshi,Member,Block 8,219,Block -8A,404 Brain Not Found,CV26-TM-34210,anshuman.26bai10158@vitbhopal.ac.in,76682 30287,VERIFIED
+197,26BCE11516,Priyam Parashar,Leader,Block 8,042,8B,Kaju Katli Commits,CV26-TM-34463,priyam.26bce11516@vitbhopal.ac.in,7357875833,VERIFIED
+198,26BCE11269,Prabal Pratap Singh,Member,Block 8,042,8B,Kaju Katli Commits,CV26-TM-34463,prabal.26bce11269@vitbhopal.ac.in,7398123830,VERIFIED
+199,26BCE10660,Farhaan Patel,Member,Block 8,021,8B,Kaju Katli Commits,CV26-TM-34463,farhaan.26bce10660@vitbhopal.ac.in,7719956199,VERIFIED
+200,26BCE10197,Ayush Majila,Member,Block 8,021,8B,Kaju Katli Commits,CV26-TM-34463,ayush.26bce10197@vitbhopal.ac.in,8527320223,VERIFIED
+201,26BCE11270,Shubham,Member,Block 8,042,8B,Kaju Katli Commits,CV26-TM-34463,shubham.26bce11270@vitbhopal.ac.in,8726179028,VERIFIED
+202,25BSA10068,Ashesh nath Yadav,Member,Block 5,B013,Block 5,Manifest Coders,CV26-TM-34778,ashesh.25bsa10068@vitbhopal.ac.in,8853969834,VERIFIED
+203,25BAI10965,Shivang Kaushal,Member,Block 5,B013,Block 5,Manifest Coders,CV26-TM-34778,shivang.25bai10965@vitbhopal.ac.in,9934030035,VERIFIED
+204,25BCE11252,Sambit Kumar Garnayak,Member,Block 5,B013,Block 5,Manifest Coders,CV26-TM-34778,sambit.25bce11252@vitbhopal.ac.in,9437683386,VERIFIED
+205,26MIB10033,AARAV BHAT,Leader,Block 8,242,8A,OverClocked,CV26-TM-34973,aarav.26mib10033@vitbhopal.ac.in,9319901116,VERIFIED
+206,26BCE115494,Komal Choudhary,Member,Block 2,F604,Block 2,OverClocked,CV26-TM-34973,komal.26bce11594@vitbhopal.ac.in,8824167303,VERIFIED
+207,26BCE10331,Varinder Aggarwal,Member,Block 8,242,8A,OverClocked,CV26-TM-34973,varinder.26bce10331@vitbhopal.ac.in,7888939005,VERIFIED
+208,26BAI10646,Anubhav Kashyap,Member,Block 8,242,8A,OverClocked,CV26-TM-34973,anubhav.26bai10646@vitbhopal.ac.in,9935723335,VERIFIED
+209,26BCE11603,Diti Pachar,Member,Block 2,F604,block 2,OverClocked,CV26-TM-34973,diti.26bce@vitbhopal.ac.in,7852885658,VERIFIED
+210,26BCE10552,Aditya kumar,Leader,Block 8,A236,Block 8,Bitwise Batallion,CV26-TM-35519,aditya.26bce10552@vitbhopal.ac.in,9250210020,VERIFIED
+211,26BAC10047,Utkarsh Singh,Member,Block 8,A742,Block 8,Bitwise Batallion,CV26-TM-35519,utkarsh.26bac10047@gmail.com,7310542784,VERIFIED
+212,26BCE10350,Aman kumar Gupta,Member,Block 8,A236,Block 8,Bitwise Batallion,CV26-TM-35519,aman.26bce10350@vitbhopal.ac.in,7460010286,VERIFIED
+213,26BET10001,Manas pandey,Member,Block 8,A236,8A,Bitwise Batallion,CV26-TM-35519,manas.26bet10001@vitbhopal.ac.in,9580442953,VERIFIED
+214,26BCE10591,Aditya,Leader,Block 7,617,Block 7 b,Baby ko database pasand hai,CV26-TM-37739,aditya.26bce10591@vitbhopal.ac.in,9752000273,VERIFIED
+215,26BAI10579,Bhavya chauhan,Member,Block 8,006,Block 8 b,Baby ko database pasand hai,CV26-TM-37739,bhavya.26bai10579@vitbhopal.ac.in,+91 91831 62447,VERIFIED
+216,26BAI10337,Shikhar,Member,Block 7,602,Block 7 b,Baby ko database pasand hai,CV26-TM-37739,shikhar.26bai10337@vitbhopal.ac.in,+91 91406 35017,VERIFIED
+217,26BAI10430,Jeevesh panday,Member,Block 7,617,Block 7 b,Baby ko database pasand hai,CV26-TM-37739,jeevesh.26bai10430@vitbhopal.ac.in,+91 73025 56569,VERIFIED
+218,26BAI10166,Shivanshu,Member,Block 7,513,Block 7 A,Baby ko database pasand hai,CV26-TM-37739,shivanshu.26bai10166@vitbhopal.ac.in,+91 94154 79463,VERIFIED
+219,25BCE11282,SHREYA ADHIKARY,Leader,Special Block,307,SPECIAL BLOCK,TECHTIDES,CV26-TM-38336,shreya.25bce11282@vitbhopal.ac.in,8910108093,VERIFIED
+220,25BCY10018,RISHAN MANNA,Member,Block 3,B209,3,TECHTIDES,CV26-TM-38336,rishan.25bcy10018@vitbhopal.ac.in,7001299543,VERIFIED
+221,25BCE10874,Akshat Rajput,Leader,Block 3,A001,Block 3,Knights,CV26-TM-39543,akshat.25bce10874@vitbhopal.ac.in,9236102633,VERIFIED
+222,25BCE10308,Abhishek Dhull,Member,Block 4,A 713,Block 4,Knights,CV26-TM-39543,abhishek.25bce10308@vitbhopal.ac.in,7082531094,VERIFIED
+223,25BCE10306,Aishwary Srivastava,Member,Block 5,B 301,Block 5 ,Knights,CV26-TM-39543,aishwary.25bce10306@vitbhopal.ac.in,9140859168,VERIFIED
+224,25BCE10194,RANVEER SINGH KUSHWAH,Member,Block 5,A 010,Block 5,Knights,CV26-TM-39543,ranveer.25bce10194@vitbhopal.ac.in,9889397837,VERIFIED
+225,26BEC10019,Tigmansh Natani,Leader,Block 8,A222,8A,CodeX,CV26-TM-40011,tigmansh.26bec10019@vitbhopal.ac.in,6263134836,VERIFIED
+226,26BCE11632,Devansh Singh,Member,Block 7,B512,7B,CodeX,CV26-TM-40011,devansh.26bce11632@vitbhopal.ac.in,9415971204,VERIFIED
+227,26BEC10058,Pankaj kumar prajapati,Member,Block 8,A221,8A,CodeX,CV26-TM-40011,pankaj.26bec10058@vitbhopal.ac.in,7052628475,VERIFIED
+228,26BAI10577,Abhineet Jha,Member,Block 8,121,8A,CodeX,CV26-TM-40011,abhineet.26bai10577@vitbhopal.ac.in,7579633212,VERIFIED
+229,26BAI10342,Manas Gupta,Member,Block 8,220,8A,CodeX,CV26-TM-40011,manas.26bai10342@vitbhopal.ac.in,8839166746,VERIFIED
+230,25BAI11300,Azalfa Siddiqua Ansari,Leader,Girls Block 1,223,Girls Block 1,Silicon Symphony,CV26-TM-40012,azalfa.25bai11300@vitbhopal.ac.in,9867869706,VERIFIED
+231,25BAI11325,Riddhiman Dutta,Member,Block 7,306,Block 7,Silicon Symphony,CV26-TM-40012,riddhiman.25bai11325@vitbhopal.ac.in,8822098353,VERIFIED
+232,26BAS10050,Yashraj Pandey,Leader,Block 8,A-341,Block 8 ,AYNEXUS,CV26-TM-40466,yashraj.26bas10050@vitbhopal.ac.in,+91 83282 87504,VERIFIED
+233,26BCE11171,Spandan Singh Tomar,Leader,Block 8,443,boys hostel block8A,Code Cartel,CV26-TM-40502,spandan.26bce11171@vitbhopal.ac.in,7070291559,VERIFIED
+234,26MIM10122,VANSHIKA JAISINGHANI,Member,Girls Block 2,E512,Girls hostel block-2,Code Cartel,CV26-TM-40502,vanshika.26mim10122@vitbhopal.ac.in,8269955422,VERIFIED
+235,26BHI10008,Archita Shukla,Member,Girls Block 2,D409,girls hostel block 2,Code Cartel,CV26-TM-40502,archita.26bhi10008@vitbhopal.ac.in,7898488090,VERIFIED
+236,26MIM10189,Kushal Farkya,Member,Block 8,721,boys hostel block 8A,Code Cartel,CV26-TM-40502,kushal.26mim10189@vitbhopal.ac.in,9770021125,VERIFIED
+237,25MIP10042,Anushka Gupta,Leader,Block 1,B158,Block 1,4Rangers,CV26-TM-40614,anushka.25mip10042@vitbhopal.ac.in,9405907124,VERIFIED
+238,25BCE10147,Nitya Gargi Srivastava,Member,Block 1,420,Block 1,4Rangers,CV26-TM-40614,nitya.25bce10147@vitbhopal.ac.in,919711445087,VERIFIED
+239,25BCE10007,Konkona Das,Member,Special Block,336,Special block,4Rangers,CV26-TM-40614,konkona.25bce10007@vitbhopal.ac.in,918233709939,VERIFIED
+240,25BCE10750,Anjali Sonkar,Member,Special Block,326,Special Block,4Rangers,CV26-TM-40614,anjali.25bce10750@vitbhopal.ac.in,919420345637,VERIFIED
+241,25BAI10432,Sweety Kumari,Member,Special Block,208,Special Block ,Ctrl+V,CV26-TM-41457,sweety.25bai10432@vitbhopal.ac.in,8789579369,VERIFIED
+242,25BAI10354,Anmol Panjwani,Member,Block 1,262,Block 1,Ctrl+V,CV26-TM-41457,anmol.25bai10354@vitbhopal.ac.in,9580240869,VERIFIED
+243,25BAI11492,Rachita Patel,Member,Block 1,276,Block 1,Ctrl+V,CV26-TM-41457,rachita.25bai11492@vitbhopal.ac.in,9250972759,VERIFIED
+244,25BAI11379,ANMOL MISHRA,Leader,Block 4,A503,BLOCK 4,CodeFare,CV26-TM-42382,anmol.25bai11379@vitbhopal.ac.in,9220627968,VERIFIED
+245,25BCE10347,AYUSHMANN PRAKASH,Member,Block 4,A503,BLOCK 4,CodeFare,CV26-TM-42382,ayushmann.25bce10347@vitbhopal.ac.in,7855863206,VERIFIED
+246,25BCE10402,SHAURYA AGRAWAL,Member,Block 4,A503,BLOCK 4,CodeFare,CV26-TM-42382,shaurya.25bce10402@vitbhopal.ac.in,8233796759,VERIFIED
+247,25BAI10834,PRIYANSH VIVEK,Member,Block 4,A503,BLOCK 4,CodeFare,CV26-TM-42382,priyansh.25bai10834@vitbhopal.ac.in,7597558926,VERIFIED
+248,25BAI10090,Abhinav Upadhyay,Member,Block 4,B407,BLOCK 4,CodeFare,CV26-TM-42382,abhinav.25bai10090@vitbhopal.ac.in,6307913041,VERIFIED
+249,26MIM10094,ASHU,Leader,Girls Block 2,G508,GIRLS  BLOCK 2,Phoenix,CV26-TM-42919,ashu.26mim10094@vitbhopal.ac.in,6307473787,VERIFIED
+250,26BCE11650,Debangana Dey,Member,Girls Block 2,H402,GIRLS  BLOCK 2,Phoenix,CV26-TM-42919,debangana.26bce11650@vitbhopal.ac.in,8787785575,VERIFIED
+251,26MIM10151,MANSI  MALVIYA,Member,Girls Block 2,C610,GIRLS  BLOCK 2,Phoenix,CV26-TM-42919,mansi.26mim10151@vitbhopal.ac.in,7974325373,VERIFIED
+252,26BCY10120,Nitya Srivastava,Member,Girls Block 2,B108,GIRLS BLOCK 2,Phoenix,CV26-TM-42919,nitya.26bcy10120@vitbhopal.ac.in,7355776557,VERIFIED
+253,26BCY10010,Varun Rathore,Leader,Block 8,A431,Block 8A,Climbers,CV26-TM-43200,varun.26bcy10010@vitbhopal.ac.in,9319137229,VERIFIED
+254,26BCE11123,Manish Kumar,Member,Block 8,A431,Block 8A,Climbers,CV26-TM-43200,manish.26bce11123@vitbhopal.ac.in,9122163549,VERIFIED
+255,26BAI10054,ABHIJAY MALIK,Leader,Block 7,A403,HOSTEL7,TEAM X,CV26-TM-43385,abhijay.26bai10054@vitbhopal.ac.in,7060989113,VERIFIED
+256,26BAI10056,Sanskar Shrivastava,Member,Block 7,A406,HOSTEL BLOCK 7,TEAM X,CV26-TM-43385,sanskar.26bai10056@vitbhopal.ac.in,9098388349,VERIFIED
+257,26BEC10015,Ahir Preetesh,Member,Block 7,A406,HOSTEL BLOCK 7,TEAM X,CV26-TM-43385,ahir.26bec10015@vitbhopal.ac.in,8535069424,VERIFIED
+258,24BCE10420,Shaik Saba Zairah,Leader,Girls Block 2,E305,Girls Block 2,Codigo al Rescate,CV26-TM-43676,shaik.24bce10420@vitbhopal.ac.in,9821856689,VERIFIED
+259,24BCE10436,Nidhan Jain,Member,Block 6,D401,Block 6,Codigo al Rescate,CV26-TM-43676,nidhan.24bce10436@vitbhopal.ac.in,7357951108,VERIFIED
+260,24BCE11426,Divyam Gulgulia,Member,Block 6,C611,Block 6,Codigo al Rescate,CV26-TM-43676,divyam.24bce11426@vitbhopal.ac.in,7073422889,VERIFIED
+261,25BAI11629,PIYUSH GUPTA,Member,Block 4,B702,Block 4,Codigo al Rescate,CV26-TM-43676,piyush.25bai11629@vitbhopal.ac.in,7409407231,VERIFIED
+262,26MIM10205,Harshit Karn,Member,Block 8,423,Block 8B,Codigo al Rescate,CV26-TM-43676,harshit.26mim10205@vitbhopal.ac.in,7870931248,VERIFIED
+263,26BCE11497,Sidra Rais,Leader,Girls Block 2,F611,Girls Block-2,Quorix,CV26-TM-43871,sidra.26bce11497@vitbhopal.ac.in,9548074962,VERIFIED
+264,26BAI10127,Anand Dixit,Member,Block 8,A531,Boys Block-8,Quorix,CV26-TM-43871,anand.26bai10127@vitbhopal.ac.in,8299312508,VERIFIED
+265,25MIM10062,VEER JAIN,Leader,Block 4,B013,BLOCK 4,Byte Bridge 2.0,CV26-TM-44665,veer.25mim10062@vitbhopal.ac.in,8109325966,VERIFIED
+266,25BAI10870,Palak Gupta,Member,Block 1,159,BLOCK 1,Byte Bridge 2.0,CV26-TM-44665,palak.25bai10870@vitbhopal.ac.in,8707208197,VERIFIED
+267,25BCE10487,Deepaansh Kapoor,Member,Block 4,B013,BLOCK 4,Byte Bridge 2.0,CV26-TM-44665,deepaansh.25bce10487@vitbhopal.ac.in,9793999036,VERIFIED
+268,25BCE10453,Kavya Gupta,Member,Block 2,G306,BLOCK 2,Byte Bridge 2.0,CV26-TM-44665,kavya.25bce10453@vitbhopal.ac.in,9555697876,VERIFIED
+269,25BCE10770,Anshika Singh,Member,Block 1,159,BLOCK 1,Byte Bridge 2.0,CV26-TM-44665,anshika.25bce10770@vitbhopal.ac.in,9236082043,VERIFIED
+270,25BAC10001,SHIVRATTAN SINGH SIDHU,Leader,Block 4,B113,Block 4,SYNTAX SYNDICATE,CV26-TM-45116,shivrattan.25bac10001@vitbhopal.ac.in,9438793856,VERIFIED
+271,25BAI11161,Divyam Verma,Member,Block 4,B113,Block 4,SYNTAX SYNDICATE,CV26-TM-45116,divyam.25bai11161@vitbhopal.ac.in,6006589978,VERIFIED
+272,25BAC10014,Madhav Bhardwaj,Member,Block 4,B113,Block 4,SYNTAX SYNDICATE,CV26-TM-45116,madhav.25bac10014@vitbhopal.ac.in,8630430229,VERIFIED
+273,24BCY10331,Taushif Khan,Member,Block 1,B-040,Block 1,The Titans,CV26-TM-45478,taushif.24bcy10331@vitbhopal.ac.in,8006210029,VERIFIED
+274,24BCE10510,Prem Dhakad,Member,Block 1,B-040,Block 1,The Titans,CV26-TM-45478,prem.24bce10510@vitbhopal.ac.in,7582895972,VERIFIED
+275,26BCE11455,Akriti Singh,Member,Block 2,508,Block 2,IMF,CV26-TM-45594,akriti.26bce11455@vitbhopal.ac.in,6264975912,VERIFIED
+276,26BCE10281,Harsh Yadav,Member,Block 8,007,Block 8,IMF,CV26-TM-45594,harsh.26bce10281@vitbhopal.ac.in,9424006543,VERIFIED
+277,26BCE10382,TIMON SAMNIWAR,Leader,Block 7,A209,Boys Hostel Block 7,Core 5ive,CV26-TM-45597,timon.26bce10382@vitbhopal.ac.in,7618184500,VERIFIED
+278,26BCE10536,Jiya,Member,Girls Block 2,C510,Girls Hostel Block-2,Core 5ive,CV26-TM-45597,jiya.26bce10536@vitbhoapl.ac.in,7992396892,VERIFIED
+279,26BCE11376,Piyush Jaiswal,Member,Block 7,A211,Boys Hostel Block 7,Core 5ive,CV26-TM-45597,piyush.26bce11376@vitbhopal.ac.in,8005349371,VERIFIED
+280,26BCE10535,Divyansh Verma,Member,Block 7,A415,Boys Hostel Block 7,Core 5ive,CV26-TM-45597,divyansh.26bce10525@vitbhopal.ac.in,8319298332,VERIFIED
+281,26BCE11688,Mahi Gupta,Member,Girls Block 2,B511,Girl Hostel Block-2,Core 5ive,CV26-TM-45597,mahi.26bce11688@vitbhopal.ac.in,8962930360,VERIFIED
+282,25BAI10878,Kuldeep,Leader,Block 3,A702,BLOCK 3,TEAM 404 NAME NOT FOUND,CV26-TM-45719,kuldeep.25bai10878@vitbhopal.ac.in,917497893312,VERIFIED
+283,25BAI11449,Mansi kumari,Member,Block 1,509 ,BLOCK 1,TEAM 404 NAME NOT FOUND,CV26-TM-45719,mansi.25bai11449@vit.ac.in,6206642591,VERIFIED
+284,24BCE11453,Kuhu Dhiman,Member,Block 2,D304,BLOCK 2,TEAM 404 NAME NOT FOUND,CV26-TM-45719,kuhu.24bce11453@vitbhopal.ac.in,9319534120,VERIFIED
+285,25BAI11137,Sonali kumari,Member,Block 2,D304,BLOCK2,TEAM 404 NAME NOT FOUND,CV26-TM-45719,sonali.25bai11137@vitbhopal.ac.in,8309986168,VERIFIED
+286,26BAI10916,Prateek Verma,Leader,Block 8,A306,Block 8,AstruX,CV26-TM-45736,prateek.26bai10916@vitbhopal.ac.in,73519 70932,VERIFIED
+287,26BAI10679,Himanshi deshwal,Member,Girls Block 2,G 507,Girls Hostel Block 2,AstruX,CV26-TM-45736,himanshi.26bai10679@vitbhopal.ac.in,870 844 5616,VERIFIED
+288,26MEI10056,SURYANSH SINGH 26MEI10056,Member,Block 8,A 305,Block 8,AstruX,CV26-TM-45736,suryansh.26mei10056@vitbhopal.ac.in,8171895952,VERIFIED
+289,26MIM10072,Vansh Bhattad,Member,Block 8,A 336,Block 8,AstruX,CV26-TM-45736,vansh.26mim10072@vitbhopal.ac.in,832 950 8588,VERIFIED
+290,26BCY10130,SHRUSTI AGARWAL,Member,Girls Block 2,A 014,Girls Hostel Block 2,AstruX,CV26-TM-45736,shrusti.26bcy10130@vitbhopal.ac.in,90451 93440,VERIFIED
+291,25BAI11235,Kartikey Srivastava,Leader,Block 4,B010,Block 4,Zero/Zero,CV26-TM-46109,kartikey.25bai11235@vitbhopal.ac.in,9889118485,VERIFIED
+292,24BCE10908,Aroosh Datta,Member,Block 6,D106,Block 6,Zero/Zero,CV26-TM-46109,aroosh.24bce10908@vitbhopal.ac.in,7380476776,VERIFIED
+293,25BAI11231,Utkarsh,Member,Block 4,B010,Block 4,Zero/Zero,CV26-TM-46109,utkarsh.25bai11231@vitbhopal.ac.in,9709191392,VERIFIED
+294,25BAI10584,Atharva Kulkarni,Member,Block 4,B307,Block 4,Zero/Zero,CV26-TM-46109,atharva.25bai10584@vitbhopal.ac.in,9010763555,VERIFIED
+295,26BCY10041,Shivansh Tiwari,Leader,Block 8,A728,8A,Tinkerers,CV26-TM-47429,shivansh.26bcy10041@vitbhopal.ac.in,9398513205,VERIFIED
+296,26BEC10081,Vansh Gupta,Member,Block 8,728,Block 8 - A,Tinkerers,CV26-TM-47429,vansh.26bec10081@vitbhopal.ac.in,7457929355,VERIFIED
+297,26BCY10065,Shreeyash Mukesh Ghusalkar,Member,Block 8,728,8A,Tinkerers,CV26-TM-47429,shreeyash.26bcy10065@vitbhopal.ac.in,9156540504,VERIFIED
+298,26MIM10019,Shourya Rajeshirke,Member,Block 8,725,8A,Tinkerers,CV26-TM-47429,shourya.26mim10019@vitbhopal.ac.in,9322245963,VERIFIED
+299,26BHI10050,Bitan Deb,Member,Block 8,728,8A,Tinkerers,CV26-TM-47429,bitan.26bhi10050@vitbhopal.ac.in,8167678379,VERIFIED
+300,24BCY10225,Damini Gupta,Member,Block 2,H 301,Block 2,Project Zero,CV26-TM-49299,gdamini979@gmail.com,9201723294,VERIFIED
+301,26BCE10841,Akansha Verma,Leader,Block 2,D402,Block 2,Parallel Minds,CV26-TM-50562,akansha.26bce10841@vitbhopal.ac.in,7087671817,VERIFIED
+302,26BAI10529,VAIBHAV KUMAR,Member,Block 8,724,Block 8 A,Parallel Minds,CV26-TM-50562,vaibhav.26bai10529@vitbhopal.ac.in,8168218326,VERIFIED
+303,25BCE11035,Trusha Shivaji Dhabe,Member,Girls Block 1,411,Girls Block 1,Last Braincell,CV26-TM-50876,trusha.25bce11035@vitbhopal.ac.in,8329996096,VERIFIED
+304,25BCE10999,Ishika,Member,Girls Block 1,411,Girls Block 1,Last Braincell,CV26-TM-50876,ishika.25bce10999@vitbhopal.ac.in,7082382617,VERIFIED
+305,25BAI11624,Soumya Tandon,Member,Girls Block 1,411,Girls Block 1,Last Braincell,CV26-TM-50876,soumya.25bai11624@vitbhopal.ac.in,8423621202,VERIFIED
+306,25BSA10128,Shariya Asad,Member,Block 1,105,Block 1,5 Sherrr 🦁,CV26-TM-51236,shariya.25bsa10128@vitbhopal.ac.in,6393142558,VERIFIED
+307,26BEC10018,PRATHAM NANDAN 26BEC10018,Leader,Block 7,B211,Block 7,Runtime Error,CV26-TM-51305,pratham.26bec10018@vitbhopal.ac.in,7011158908,VERIFIED
+308,26BCE10296,Alan S Kumar,Member,Block 7,B103,Block 7,Runtime Error,CV26-TM-51305,alan.26bce10296@vitbhopal.in,9717887785,VERIFIED
+309,26BEC10016,Arunima Singh,Member,Girls Block 2,G605,Girls Block 2,Runtime Error,CV26-TM-51305,arunima.26bec10016@vitbhopal.ac.in,8824846833,VERIFIED
+310,26BAI10588,Avni shukla,Member,Block 2,414,Block 2,Quantum commit,CV26-TM-55366,avni.26bai10588@vitbhopal.ac.in,9555066827,VERIFIED
+311,24BCE10099,Harsh katiyar,Member,Block 6,B503,Block 6,Quantum commit,CV26-TM-55366,harsh.24bce10099@vitbhopal.ac.in,+91 79-85829175,VERIFIED
+312,24BCE10090,Harsh srivastava,Member,Block 6,B503,Block 6,Quantum commit,CV26-TM-55366,harsh.24bce10090@vitbhopal.ac.in,8887976582,VERIFIED
+313,26MEI10005,Pruthviraj Raut,Leader,Block 8,430,BH-8A,VoidX,CV26-TM-55420,pruthviraj.26mei10005@vitbhopal.ac.in,8177963745,VERIFIED
+314,26BCE10531,Shreyas Kumar,Member,Block 8,430,BH-8A,VoidX,CV26-TM-55420,shreyas.26bce10531@vitbhopal.ac.in,+91 62913 76274,VERIFIED
+315,26MIP10015,Anay Dondal,Member,Block 8,327,BH-8A,VoidX,CV26-TM-55420,anay.26mip10015@vitbhopal.ac.in,+91 95036 26535,VERIFIED
+316,26MEI10018,Atharav Karale,Member,Block 8,430,BH-8A,VoidX,CV26-TM-55420,atharav.26mei10018@vitbhopal.ac.in,+91 74007 21010,VERIFIED
+317,26BCE10933,Anshuman Tiwari,Member,Block 8,430,BH-8A,VoidX,CV26-TM-55420,anshuman.26bce10933@vitbhopal.ac.in,+91 85956 48807,VERIFIED
+318,25BAI10287,Vishal Malviya 25BAI10287,Member,Block 1,A 418,Block 1,404 ERROR,CV26-TM-55639,vishal.25bai10287@gmail.com,9352403884,VERIFIED
+319,25MIM10145,Roneet sarode,Member,Block 1,A 441,block 1,404 ERROR,CV26-TM-55639,roneet.25mim10145@vitbhopal.ac.in,9109694807,VERIFIED
+320,25MIM10198,Atharv Singh,Member,Block 1,A 508,Block 1,404 ERROR,CV26-TM-55639,atharv.25mim10198@vitbhopal.ac.in,9179508835,VERIFIED
+321,26BCE10595,Aashi jain,Leader,Girls Block 2,D-613,Girls hostel block  2,Tactic,CV26-TM-55678,harsh.26bai10210@vitbhopal.ac.in,9924932330,VERIFIED
+322,26BAI10475,Naeva Thakur,Member,Girls Block 2,H610,Girls block 2,Tactic,CV26-TM-55678,naeva.26bai10475@vitbhopal.ac.in,8091136824,VERIFIED
+323,26BEC10112,DEVANSH VISHWAKARMA,Leader,Block 8,043,BLOCK 8B,FutureForge,CV26-TM-57334,devansh.26bec10112@vitbhopal.ac.in,8839039767,VERIFIED
+324,26BAI11063,PARTH CHAWLA,Member,Block 8,044,block 8B,FutureForge,CV26-TM-57334,parth.26ai11063@vitbhopal.ac.in,9729414043,VERIFIED
+325,25BAI10231,ADITYA VERMA,Leader,Block 5,A509,5,BitWizards,CV26-TM-57568,aditya.25bai10231@vitbhopal.ac.in,6387104351,VERIFIED
+326,25MIP10054,Aryan Raj Mishra,Member,Block 4,A505,4,BitWizards,CV26-TM-57568,aryan.25mip10054@vitbhopal.ac.in,9651004499,VERIFIED
+327,25BAI10921,Gaurav Agrawal,Member,Block 4,B406,4,BitWizards,CV26-TM-57568,gaurav.25bai10921@vitbhopal.ac.in,9302636844,VERIFIED
+328,25BAI10276,Devpura Dhruvin Vijayprakash,Member,Block 5,A509,5,BitWizards,CV26-TM-57568,devpura.25bai10276@vitbhopal.ac.in,8320069459,VERIFIED
+329,25BCE10377,Suraj Gorakshanath Pisal,Member,Block 5,A509,5,BitWizards,CV26-TM-57568,suraj.25bce10377@vitbhopal.ac.in,7666618936,VERIFIED
+330,24BCE10985,Gunwaan Bareja,Leader,Block 1,A531,block 1,BARO,CV26-TM-57670,gunwaan.24bce10985@vitbhopal.ac.in,8278037381,VERIFIED
+331,24BAI10908,Devesh Agarwal,Member,Block 6,D301,Block 6,BARO,CV26-TM-57670,devesh.24bai10908@vitbhopal.ac.in,9936798641,VERIFIED
+332,25BAI10586,Sameer Gera,Member,Block 4,B605,Block 4,BARO,CV26-TM-57670,sameer.25bai10586@vitbhopal.ac.in,9717066799,VERIFIED
+333,24BCE10057,Sudarsh K Chauhan,Member,Block 1,A245,Block 1,BARO,CV26-TM-57670,sudarsh.24bce10057@vitbhopal.ac.in,8000973364,VERIFIED
+334,24BCY10327,Himanshu Ranjan,Member,Block 1,A107,Block 1,BARO,CV26-TM-57670,himanshu.24bcy10327@vitbhopal.ac.in,7260079130,VERIFIED
+335,25MIM10055,Anish Saha,Leader,Block 1,A446,Block 1,PattaGobi,CV26-TM-58391,anish.25mim10055@vitbhopal.ac.in,7074437495,VERIFIED
+336,25MEI10005,Sakcham Shaw,Member,Block 1,A441,Block 1,PattaGobi,CV26-TM-58391,sakcham.25mei10005@vitbhopal.ac.in,6291503345,VERIFIED
+337,25BCE11163,Ayush Kumar Singh,Member,Block 1,A441,Block 1,PattaGobi,CV26-TM-58391,ayush.25bce11163@vitbhopal.ac.in,9369732637,VERIFIED
+338,25BCE11019,Aditya Pandey,Member,Block 1,A441,Block 1,PattaGobi,CV26-TM-58391,aditya.25bce11019@vitbhopal.ac.in,9301539722,VERIFIED
+339,25MIM10158,Kowshik Raj R,Member,Block 3,B712,Block 3,PattaGobi,CV26-TM-58391,kowshik.25mim10158@vitbhopal.ac.in,7092708015,VERIFIED
+340,25BCY10187,Pragya Lodhi,Leader,Girls Block 1,B208,Girls Block 1,Neural Nexus,CV26-TM-59464,pragya.25bcy10187@vitbhopal.ac.in,8840838017,VERIFIED
+341,25BCY10172,Kratika Singh,Member,Block 1,A160,Block1,Neural Nexus,CV26-TM-59464,kratika.25bcy10172@vitbhopal.ac.in,09236165807,VERIFIED
+342,25BSA10157,Bhavya kushwaha,Member,Block 5,A128 102,Block 5,Yukti,CV26-TM-59771,bhavya.25bsa10157@vitbhopal.ac.in,8052535369,VERIFIED
+343,26BAS10019,Athom Mondal,Leader,Block 8,A102,8A,Failures,CV26-TM-60192,athom.26bas10019@vitbhopal.ac.in,8282962226,VERIFIED
+344,26BAS10031,Harsh Singh,Member,Block 8,A031,8A,Failures,CV26-TM-60192,harshvardhan.26bas10031@vitbhopal.ac.in,6291156860,VERIFIED
+345,26BCE10763,Shaurya Malik,Leader,Block 7,305,Boys block 7B,Byte Warriors,CV26-TM-60262,shaurya.26bce10763@vitbhopal.ac.in,8319523401,VERIFIED
+346,26BCE10883,Anunay kumar,Member,Block 7,202,Boys block 7 B,Byte Warriors,CV26-TM-60262,anunay.26bce10883@vitbhopal.ac.in,7764975378,VERIFIED
+347,26BHI10024,Shashthi chawla,Member,Girls Block 2,607,Girls block 2A ,Byte Warriors,CV26-TM-60262,shashthi.26bhi10024@vitbhopal.ac.in,8982999370,VERIFIED
+348,25BCE10319,RANA SWAR KEDAR,Leader,Block 5,B401,Block 5,Brute Force Hunters,CV26-TM-61286,rana.25bce10319@vitbhopal.ac.in,8347764812,VERIFIED
+349,25BCE10679,Ayonija Tripathi,Member,Block 1,A128,Block 1,Brute Force Hunters,CV26-TM-61286,ayonija.25bce10679@vitbhopal.ac.in,9528211781,VERIFIED
+350,25BSA10159,Manas Srivastava,Member,Block 5,B404,Block 5,Brute Force Hunters,CV26-TM-61286,manas.25bsa10159@vitbhopal.ac.in,8910997122,VERIFIED
+351,25BSA10163,Raushan Kumar,Member,Block 5,B404,Block 5,Brute Force Hunters,CV26-TM-61286,raushan.25bsa10163@vitbhopal.ac.in,8709671121,VERIFIED
+352,25BCY10228,Manya Goyal,Member,Block 1,B206,Block 1,Brute Force Hunters,CV26-TM-61286,manya.25bcy10228@vitbhopal.ac.in,8595220472,VERIFIED
+353,25BCE10685,VAIBHAV JAISWAL,Leader,Block 4,a313,block 4,infinity cubit,CV26-TM-62799,vaibhav.25bce10685@vitbhopal.ac.in,7880922430,VERIFIED
+354,26BAI10131,SUKRITI CHAURASIA,Member,Block 2,A603,Block 2,infinity cubit,CV26-TM-62799,sukriti.26bai10131@vitbhopal.ac.in,70429 47204,VERIFIED
+355,26BCE10201,Avika gupta,Member,Block 2,A602,Block 2,infinity cubit,CV26-TM-62799,avika.26bce10201@vitbhopal.ac.in,78520 31717,VERIFIED
+356,25MIM10070,Vannadi Pallavi,Member,Block 1,RR31,Block 1,infinity cubit,CV26-TM-62799,vannadi.25mim10070@vitbhopal.ac.in,83417 32369,VERIFIED
+357,25BCE10630,Adrutha Leelalakshmi,Leader,Special Block,202,Special Block ,Syntax,CV26-TM-63042,adrutha.25bce10630@vitbhopal.ac.in,8590666243,VERIFIED
+358,25BCE10605,Rutuja Kharode,Member,Girls Block 1,118,GH Block 1,Syntax,CV26-TM-63042,rutuja.25bce10605@vitbhopal.ac.in,9322546464,VERIFIED
+359,25BCE10844,Aditi Sahu,Member,Girls Block 1,447,GH Block 1,Syntax,CV26-TM-63042,aditi.25bce10844@vitbhopal.ac.in,8756782460,VERIFIED
+360,25MEI10037,Umang Patel,Leader,Block 5,B 205,5,Umang,CV26-TM-64062,umang.25mei10037@vitbhopal.ac.in,7518672677,VERIFIED
+361,25BCE11128,Acheev Dhakar,Member,Block 5,A301,5,Umang,CV26-TM-64062,acheev.25bce11128@vitbhopal.ac.in,9358736338,VERIFIED
+362,25BCE11336,KHYATI SINGH 25BCE11336,Leader,Girls Block 1,405,GIRL BLOCK1 ,pointerX,CV26-TM-66183,khyati.25bce11336@vitbhopal.ac.in,9634080845,VERIFIED
+363,25BAI11635,Shivani Sahay,Member,Girls Block 1,405,girl block 1,pointerX,CV26-TM-66183,shivani.25bai11635@vitbhoapl.ac.in,7779976269,VERIFIED
+364,25MEI10034,Ananya Varshney,Member,Girls Block 1,402,girls block1 ,pointerX,CV26-TM-66183,ananya.25mei10034@vitnhopal.ac.in,8630934035,VERIFIED
+365,25BCE10206,Aayushi,Member,Girls Block 1,350,girl block 1,pointerX,CV26-TM-66183,aayushi.25bce10206@vitbhopal.ac.in,6394393455,VERIFIED
+366,25MIM10056,Sachin Sundareswaran,Leader,Block 1,A 501,Block 1,OOPS we coded again,CV26-TM-66542,sachin.25mim10056@vitbhopal.ac.in,6364526162,VERIFIED
+367,25BHI10110,L Akash,Member,Block 1,A 501,Block 1,OOPS we coded again,CV26-TM-66542,akash.25bhi10110@vitbhopal.ac.in,8076417781,VERIFIED
+368,25BAI11622,Sandeep Ganesh,Member,Block 5,314,Block 5,OOPS we coded again,CV26-TM-66542,sandeep.25bai11622@vitbhopal.ac.in,9025967074,VERIFIED
+369,25BHI10021,Shri Devith,Member,Block 1,A 501,Block 1,OOPS we coded again,CV26-TM-66542,shri.25bhi10021@vitbhopal.ac.in,7904789214,VERIFIED
+370,25MEI10018,Dhanush,Member,Block 1,A 449,Block 1,OOPS we coded again,CV26-TM-66542,dhanush.25mei10018@vitbhopal.ac.in,7708463730,VERIFIED
+371,25BCY10001,Dhyani Atulbhai Rabadia,Leader,Special Block,R230,Special Block,NBCC,CV26-TM-67179,dhyani.25bcy10001@vitbhopal.ac.in,9824471777,VERIFIED
+372,25MIM10159,Uttara Chaturvedi,Member,Girls Block 1,G13,Girls Block 1,NBCC,CV26-TM-67179,uttara.25mim10159@vitbhopal.ac.in,+91 95694 70781,VERIFIED
+373,25MIM10155,Saloni Teotia,Member,Special Block,R107,Special Block,NBCC,CV26-TM-67179,saloni.25mim10155@vitbhopal.ac.in,+91 82730 70709,VERIFIED
+374,25MIM10054,Daralsha Sajid,Member,Special Block,R107,Special Block,NBCC,CV26-TM-67179,daraksha.25mim10054@vitbhopal.ac.in,+91 84206 57593,VERIFIED
+375,26BCE11538,Ajay Mishra,Leader,Block 8,A325,Block 8A,CJP (Coders Janta Party),CV26-TM-67276,ajay.26bce11538@vitbhopal.ac.in,7839952388,VERIFIED
+376,26BCE10783,Jatin kumar singh,Member,Block 8,A309,Block 8A,CJP (Coders Janta Party),CV26-TM-67276,jatin.26bce10783@vitbhopal.ac.in,9289079657,VERIFIED
+377,26BCY10034,Prathmesh Choughule,Member,Block 8,A441,Block 8A,CJP (Coders Janta Party),CV26-TM-67276,prathmesh.26bcy10034@vitbhopal.ac.in,8160587408,VERIFIED
+378,26BCE11399,Samiran kabde,Member,Block 8,A426,Block 8A ,CJP (Coders Janta Party),CV26-TM-67276,samiran.26bce11399@vitbhopal.ac.in,9403922271,VERIFIED
+379,26BCE10385,Vaidehi Singh,Leader,Girls Block 2,H601,Girls Hostel block 2 ,Parallax,CV26-TM-67365,vaidehi.26bce10385@vitbhopal.ac.in,9241221618,VERIFIED
+380,26BCE11022,Akriti Singh,Member,Girls Block 2,H601,Girls Hostel block 2 ,Parallax,CV26-TM-67365,akriti.26bce11022@vitbhopal.ac.in,9833394149,VERIFIED
+381,26BCE10785,Vaishnavi Sachan,Member,Girls Block 2,C610,Girls Hostel block 2,Parallax,CV26-TM-67365,vaishnavi.26bce10785@vitbhopal.ac.in,9196333176,VERIFIED
+382,26BCE11035,Samriddhi Singh,Member,Girls Block 2,D417,Girls Hostel block 2 ,Parallax,CV26-TM-67365,samriddhi.26bce11035@vitbhopal.ac.in,9696389530,VERIFIED
+383,26BCE10542,Jagriti Singh,Member,Girls Block 2,H601,Girls Hostel block 2,Parallax,CV26-TM-67365,jagriti.26bce10542@vitbhopal.ac.in,9120086803,VERIFIED
+384,26BAI10536,AABHAS TIWARI,Leader,Block 8,A-237,8A,PURPLE COMET,CV26-TM-69126,aabhas.26bai10536@vitbhopal.ac.in,9537401018,VERIFIED
+385,26BCE10593,Priyansh Prakashan,Member,Block 8,A-022,8A,PURPLE COMET,CV26-TM-69126,priyansh.26bce10593@vitbhopal.ac.in,9076701026,VERIFIED
+386,26BCE10959,Annya Mishra,Member,Block 2,D604,Block 2,PURPLE COMET,CV26-TM-69126,annya.26bce10959@vitbhopal.ac.in,6394044264,VERIFIED
+387,26BAI10764,Vaibhav Sharma,Member,Block 8,A-235,8A,PURPLE COMET,CV26-TM-69126,vaibhav.26bai10536@vitbhopal.ac.in,9687292976,VERIFIED
+388,26BAI10450,Geet Taksande,Member,Block 8,A-021,8A,PURPLE COMET,CV26-TM-69126,geet.26bai10450@vitbhopal.ac.in,7066662026,VERIFIED
+389,25BAI10380,YUVRAJ SINGH KAUSHAL,Leader,Block 4,A303,block 4,404 Not Found,CV26-TM-69354,yuvraj.25bai10380@vitbhopal.ac.in,9244931770,VERIFIED
+390,25BAI10532,PRATEEK BHARADWAJ,Member,Block 4,A312,block4,404 Not Found,CV26-TM-69354,prateek.25bai10532@vitbhopal.ac.in,9971332289,VERIFIED
+391,25BAI11189,PRANJAL DUBEY,Member,Block 4,A001,block 4,404 Not Found,CV26-TM-69354,pranjal.25bai11189@vitbhopal.ac.in,8127004949,VERIFIED
+392,25BCE10278,Kunal Mamgai,Leader,Block 4,A713,Block 4,Team Neural,CV26-TM-70670,kunal.25bce10278@vitbhopal.ac.in,8077827990,VERIFIED
+393,25BAI10927,Daksh Nagar,Member,Block 3,A406,Black 3,Team Neural,CV26-TM-70670,daksh.25bai10927@vitbhopal.ac.in,8619715829,VERIFIED
+394,25BCE10213,Darshil Jha,Member,Block 3,A209,Block 3,Team Neural,CV26-TM-70670,darshil.25bce10213@vitbhopal.ac.in,7014692597,VERIFIED
+395,25BCE10903,Aryavarman Samantaray,Member,Block 4,A308,Block 4,Team Neural,CV26-TM-70670,aryavarman.25bce10903@vitbhopal.ac.in,9178012369,VERIFIED
+396,25BCE10299,Rasesh Varshney,Member,Block 4,A713,Block 4,Team Neural,CV26-TM-70670,rasesh.25bce10299@vitbhopal.ac.in,9399690382,VERIFIED
+397,26BAI10319,Sarthak Singh,Leader,Block 7,A316,7A,byte force,CV26-TM-70753,sarthak.26bai10319@vitbhopal.ac.in,9140602398,VERIFIED
+398,26BAI10218,Adtiya Kumar Singh,Member,Block 7,A314,7A,byte force,CV26-TM-70753,aditya.26bce10219@vitbhopal.ac.in,9582610828,VERIFIED
+399,26BCE11259,Rudrapratap Singh Gautam,Member,Block 8,220,8A,byte force,CV26-TM-70753,rudra.26bce11259@vitbhopal.ac.in,9935340118,VERIFIED
+400,26BCE10797,Aditya prakash singh,Member,Block 7,A314,7A,byte force,CV26-TM-70753,aditya.26bce10797@vitbhopal.ac.in,91406602398,VERIFIED
+401,26BCE10065,Atharva Chandra Srivastava,Member,Block 7,A314,7A,byte force,CV26-TM-70753,atharva.26bce10065@vitbhopal.ac.in,6306116606,VERIFIED
+402,26BCE11729,Kartik Nirwan,Leader,Block 7,A505,7,ByteMe,CV26-TM-71033,kartik.26bce11729@vitbhopal.ac.in,8968005848,VERIFIED
+403,26BCE10412,Aman Kumar Ojha,Member,Block 7,508,7A,ByteMe,CV26-TM-71033,aman.26bce10412@vitbhopal.ac.in,9086023032,VERIFIED
+404,26BAI10740,Aditya Raj Kuntal,Member,Block 7,508,7A,ByteMe,CV26-TM-71033,aditya.26bai10740@vitbhopal.ac.in,8077782751,VERIFIED
+405,26BAI10435,Amrit Vats,Member,Block 7,508,7A,ByteMe,CV26-TM-71033,amrit.26bai10435@vitbhopal.ac.in,8707438990,VERIFIED
+406,26BCE11368,Suryansh Khandelwal,Leader,Block 7,A208,Block 7,GHOSTBYTE,CV26-TM-71556,suryansh.26bce11368@vitbhopal.ac.in,9479637775,VERIFIED
+407,26BSA10023,Rakshan Mathur,Member,Block 8,A008,Block 8,GHOSTBYTE,CV26-TM-71556,rakshan.26bsa10023@vitbhopal.ac.in,9530241173,VERIFIED
+408,26MIM10153,Bipul Kumar,Member,Block 8,A038,Block 8,GHOSTBYTE,CV26-TM-71556,bipul.26mim10153@vitbhopal.ac.in,7352617541,VERIFIED
+409,26BAI10770,Gourav Tiwari,Member,Block 8,A018,Block 8,GHOSTBYTE,CV26-TM-71556,gourav.26bai10770@vitbhopal.ac.in,6260047409,VERIFIED
+410,26BAI10540,Ashutosh Tiwari,Member,Block 8,A013,Block 8,GHOSTBYTE,CV26-TM-71556,ashutosh.26bai10540@vitbhopal.ac.in,8839100533,VERIFIED
+411,26BEC10031,Dev Sharma,Leader,Block 7,A102,Block 7,code pirates,CV26-TM-71719,dev.26bec10031@vitbhopal.ac.in,7568739537,VERIFIED
+412,26BEC10054,Mathew Mayank,Member,Block 7,A101,Block 7,code pirates,CV26-TM-71719,mathew.26bec10054@vitbhopal.ac.in,7091610637,VERIFIED
+413,26BCE11440,Aditya Yadav,Member,Block 7,A101,Block 7,code pirates,CV26-TM-71719,aditya.26bce1140@vitbhopal.ac.in,9118074807,VERIFIED
+414,26MIB10032,Samarth Tyagi,Member,Block 7,A102,Block 7,code pirates,CV26-TM-71719,samarth.26mib10032@vitbhopal.ac.in,8929340869,VERIFIED
+415,25BCE11279,Vaishnavi Asati,Leader,Girls Block 1,459,Girls Block 1,CodeStrix,CV26-TM-72737,vaishnavi.25bce11279@vitbhopal.ac.in,6264229798,VERIFIED
+416,25BAI11166,Puneet Agarwal,Member,Block 4,B302,Block 4,CodeStrix,CV26-TM-72737,puneet.25bai11166@vitbhopal.ac.in,9580592906,VERIFIED
+417,25BAI10408,Akshara Khandelwal,Member,Girls Block 1,409,Girls Block 1,CodeStrix,CV26-TM-72737,akshara.25bai10408@vitbhopal.ac.in,8824005541,VERIFIED
+418,25BAI10951,BHUMIKA KOTHARI,Member,Special Block,339,Special Block,VoidSmiths,CV26-TM-73047,bhumika.25bai10951@vitbhopal.ac.in,7489491128,VERIFIED
+419,25BHI10041,Shaurya Pareek,Member,Block 5,110,BLOCK 5,VoidSmiths,CV26-TM-73047,shaurya.25bhi10041@vitbhopal.ac.in,6351091621,VERIFIED
+420,25BHI10044,Yash Kesarwani,Member,Block 5,110,BLOCK 5,VoidSmiths,CV26-TM-73047,yash.25bhi10044@vitbhopal.ac.in,7089891061,VERIFIED
+421,26BCE10408,Augustya Khatri,Leader,Block 8,039,Block 8A,Idea monkeys,CV26-TM-73449,augustya.26bce10408@vitbhopal.ac.in,8982076323,VERIFIED
+422,26BAS10091,Evika Singh,Member,Girls Block 2,E601,GH2,Idea monkeys,CV26-TM-73449,evika.26bas10091@vitbhopal.ac.in,8433801810,VERIFIED
+423,26BCE11730,Priyadarshini Jaiswal,Member,Girls Block 2,H411,GH2,Idea monkeys,CV26-TM-73449,priyadarshini.26bce11730@vitbhopal.ac.in,9714015973,VERIFIED
+424,26BCE11334,Ritikka Sinha,Member,Girls Block 2,H411,GH2,Idea monkeys,CV26-TM-73449,ritikka.26bce11334@vitbhopal.com,9477063118,VERIFIED
+425,26BCE11622,Ekansh Gupta,Member,Block 8,A615,8A,Idea monkeys,CV26-TM-73449,ekansh.26bce11622@vitbhopal.ac.in,8957950125,VERIFIED
+426,25BAI10431,Raag Shri,Leader,Girls Block 1,A170,Girls Block 1,KUCH BHI,CV26-TM-73613,raag.25bai10431@vitbhopal.ac.in,7010813209,VERIFIED
+427,25BCE10358,Cenoy Francis Tomy,Member,Block 5,A712,Boys Block 5,KUCH BHI,CV26-TM-73613,cenoy.25bce10358@vitbhopal.ac.in,9289152289,VERIFIED
+428,25BAI10179,Aditi Patel,Member,Girls Block 1,B254,Girls Block 1,KUCH BHI,CV26-TM-73613,aditi.25bai10179@vitbhopal.ac.in,8604924380,VERIFIED
+429,26BAI10472,Deepanshu kumar,Leader,Block 8,628,Block 8A,Oracle,CV26-TM-73852,deepansh.26bai10472@vitbhopal.ac.in,9569918323,VERIFIED
+430,26BAI10996,Prasan prabhakar rai,Member,Block 8,502,Block 8A,Oracle,CV26-TM-73852,prasan.26bai10996@vitbhopal.ac.in,9214371870,VERIFIED
+431,26BCE10607,Ayush shukla,Member,Block 8,628,Block 8A,Oracle,CV26-TM-73852,ayush.26bce10607@vitbhopal.ac.in,9305552856,VERIFIED
+432,26BAI10256,Abhijeet Dadhich,Member,Block 8,639,Block 8A,Oracle,CV26-TM-73852,abhijeet.26bai10256@vitbhopal.ac.in,7728922771,VERIFIED
+433,26BEC10125,Atulya singh,Member,Block 8,418,Block 8A,Oracle,CV26-TM-73852,atulya.26bec10125@vitbhopal.ac.in,7007908405,VERIFIED
+434,26BCE10685,YUVRAJ SINGH,Leader,Block 7,309,BLOCK 7A,TEAM JARVIS,CV26-TM-73897,yuvraj.26bce10685@vitbhopal.ac.in,8400775627,VERIFIED
+435,26BCE11243,SANSKAR GUPTA,Member,Block 8,022,BLOCK 8B,TEAM JARVIS,CV26-TM-73897,sanskar.26bce11243@vitbhopal.ac.in,7460058802,VERIFIED
+436,26BAS10043,SAYANTAN PAL,Member,Block 8,044,BLOCK 8B,TEAM JARVIS,CV26-TM-73897,sayantan.26bas10043@vitbhopal.ac.in,7047172797,VERIFIED
+437,26BCE11351,CHANDAN YADAV,Member,Block 8,123,BLOCK 8B,TEAM JARVIS,CV26-TM-73897,chandan.26bce11351@vitbhopal.ac.in,6394755941,VERIFIED
+438,26BCE11268,SHIVAANSH SRIVASTAVA,Member,Block 8,505,BLOCK 8A,TEAM JARVIS,CV26-TM-73897,shivaansh.26bce11268@vitbhopal.ac.in,8528964751,VERIFIED
+439,25BCE10720,Naman Gundecha,Leader,Block 5,A005,Block 5,ByteBloom,CV26-TM-73965,naman.25bce10720@vitbhopal.ac.in,8329115798,VERIFIED
+440,25BCE10631,Spoorthi Chandra,Member,Girls Block 1,322,Girl Hostel 1,ByteBloom,CV26-TM-73965,spoorthi.25bce10631@vitbhopal.ac.in,9154160067,VERIFIED
+441,25BCE11421,Jheel Shah,Member,Girls Block 1,174,Girl hostel block 1,ByteBloom,CV26-TM-73965,jheel.25bce11421@vitbhopal.ac.in,7400751235,VERIFIED
+442,24BCE10089,Mridul Jaiswal,Leader,Block 1,A137,Block 1,BugHeBug,CV26-TM-74259,mridul.24bce10089@vitbhopal.ac.in,9696025043,VERIFIED
+443,24BCE11084,Varun Kushwah,Member,Block 1,A339,Block 1,BugHeBug,CV26-TM-74259,varun.24bce11084@vitbhopal.ac.in,7697131464,VERIFIED
+444,24BSA10264,Himanshi Sonkusale,Member,Special Block,R232,Recreational block,BugHeBug,CV26-TM-74259,himanshi.24bsa10264@vitbhopal.ac.in,8793924782,VERIFIED
+445,24BCE10937,Sachi Jha,Member,Special Block,R232,Recreational block ,BugHeBug,CV26-TM-74259,sachi.24bce10937@vitbhopal.ac.in,9810988183,VERIFIED
+446,26MEI10029,Vicky singh,Leader,Block 8,739,8A,Cheel ke bhagat,CV26-TM-74354,vicky.26mei10029@vitbhopal.ac.in,6232647399,VERIFIED
+447,26BCY10099,Tanmay Nijhawan,Member,Block 8,714,8-a,Cheel ke bhagat,CV26-TM-74354,tanmay.26bcy10099@vitbhopal.ac.in,9996892568,VERIFIED
+448,26BME10004,Fahim Aavri,Member,Block 8,740,8-a,Cheel ke bhagat,CV26-TM-74354,fahim.26bmei10004@vitbhopal.ac.in,9904258803,VERIFIED
+449,25BCE11397,Gaurav Kumar Singh,Leader,Block 1,A520,1,Syntax-Syndicate,CV26-TM-74630,gaurav.25bce11397@vitbhopal.ac.in,9915816350,VERIFIED
+450,25BCG10037,Tejaswi Hegde,Member,Block 5,A210,5,Syntax-Syndicate,CV26-TM-74630,tejaswi.25bcg10037@vitbhopal.ac.in,+91 91520 93894,VERIFIED
+451,25BET10047,Krishna Porwal,Member,Block 5,A209,5,Syntax-Syndicate,CV26-TM-74630,krishna.25bet10047@vitbhopal.ac.in,+91 62648 24061,VERIFIED
+452,25BCE11401,Manas Tiwari,Member,Block 5,A209,5,Syntax-Syndicate,CV26-TM-74630,manas.25bce11401@vitbhopal.ac.in,+91 97301 73600,VERIFIED
+453,25BCE10249,Karri Udaya Reddy,Leader,Girls Block 1,RR31,Girls Block 1,Null Pointers,CV26-TM-74666,karri.25bce10249@vitbhopal.ac.in,8637288493,VERIFIED
+454,25BCE11243,Kumari Shikha Kushwaha,Member,Girls Block 1,511,Girls Block 1,Null Pointers,CV26-TM-74666,kumari.25bce11243@vitbhopal.ac.in,8789296323,VERIFIED
+455,25BAI11191,Saina Alam,Member,Girls Block 1,RR31,Girls Block 1,Null Pointers,CV26-TM-74666,saina.25bai11191@vitbhopal.ac.in,6232341800,VERIFIED
+456,25BCE10703,Dipika Anand,Member,Girls Block 1,511,Girls Block 1,Null Pointers,CV26-TM-74666,dipika.25bce10703@vitbhopal.ac.in,8486083235,VERIFIED
+457,26BCE10238,Naman Mittal,Leader,Block 7,A611,Block 7,Code Goblins,CV26-TM-74924,naman.26bce10238@vitbhopal.ac.in,9267902872,VERIFIED
+458,26BCE10727,Prashant Rawat,Member,Block 7,A612,Block 7,Code Goblins,CV26-TM-74924,prashant.26bce10727@vitbhopal.ac.in,6396191357,VERIFIED
+459,26BCE10311,Rohan Sharma,Leader,Block 7,A407,"Boy Hostel, Block 7",The Unix Nerds,CV26-TM-75246,rohan.26bce10311@vitbhopal.ac.in,9068444784,VERIFIED
+460,26BCE10416,Ranveer Singh,Member,Block 7,A407,"Boys Hostel, Block 7",The Unix Nerds,CV26-TM-75246,ranveer.26bce10416@vitbhopal.ac.in,7505810119,VERIFIED
+461,26BAI10175,Kirti Mehta,Leader,Girls Block 2,D610,Girls Hostel Block 2,Nova five,CV26-TM-75371,kirti.26bai10175@vitbhopal.ac.in,9135209344,VERIFIED
+462,26BAI10164,Aarna Gupta,Member,Girls Block 2,D609,Girls Hostel Block 2,Nova five,CV26-TM-75371,aarna.26bai10164@vitbhopal.ac.in,7982709480,VERIFIED
+463,26BAI10354,Kanika Shekhawat,Member,Girls Block 2,F511,Girls Hostel Block 2,Nova five,CV26-TM-75371,kanika.26bai10354@vitbhopal.ac.in,9650134361,VERIFIED
+464,26BAI10684,Mouli Goyal,Member,Girls Block 2,A609,Girls Hostel Block 2,Nova five,CV26-TM-75371,mouli.26bai10684@vitbhopal.ac.in,7337291777,VERIFIED
+465,26BCY10085,Devanshi Kabra,Member,Girls Block 2,F506,Girls Hostel Block 2,Nova five,CV26-TM-75371,devanshi.26bcy10085@vitbhopal.ac.in,9238752498,VERIFIED
+466,26MIM10003,Vedansh Shukla,Leader,Block 8,734,8a,Error404,CV26-TM-75668,vedansh.26mim10003@vitbhopal.ac.in,8931032091,VERIFIED
+467,26BEC10096,Hitarth suntha,Member,Block 8,727,Block 8A,Error404,CV26-TM-75668,hitarth.26bec10096@vitbhopal.ac.in,9265268059,VERIFIED
+468,26BCE10745,Harsh Shrivastava,Member,Block 8,735,Block 8A,Error404,CV26-TM-75668,harsh.26bce10745@vitbhopal.ac.in,9871852196,VERIFIED
+469,26BAI10757,Rituparn Saraf,Member,Block 8,714,Block 8A,Error404,CV26-TM-75668,rituparn.26bai10757@vitbhopal.ac.in,9340354950,VERIFIED
+470,26BCY10037,Bhavesh Goyal,Member,Block 8,705,Block 8A,Error404,CV26-TM-75668,bhavesh.26bcy10037@vitbhopal.ac.in,9660641378,VERIFIED
+471,26BCE10790,Ved Maheshwari,Leader,Block 8,008,Block 8,Alt F4 Syndicate,CV26-TM-75945,ved.26bce10790@vitbhopal.ac.in,7974921119,VERIFIED
+472,26BHI10041,Aditya Pratap Singh,Member,Block 8,018,Block 8 ,Alt F4 Syndicate,CV26-TM-75945,aditya.26bhi10041@vitbhopal.ac.in,9827870506,VERIFIED
+473,26BAI10349,Yatharth T Verma,Member,Block 8,038,Block 8,Alt F4 Syndicate,CV26-TM-75945,yatharth.26bai10349@vitbhopal.ac.in,7974473730,VERIFIED
+474,25BCE10932,Sanskriti,Leader,Girls Block 1,355,Girls block 1,Matrix,CV26-TM-76094,sanskriti.25bce10932@vitbhopal.ac.in,9576406334,VERIFIED
+475,25MIB10006,Tanvi Pandit,Member,Special Block,S-135,Special block ,Matrix,CV26-TM-76094,tanvi.25mib10006@vitbhopal.ac.in,9755467244,VERIFIED
+476,25BCE11395,Stutie Agrawaal,Leader,Block 1,171,Block 1 ,Raptors,CV26-TM-76342,stutie.25bce11395@vitbhopal.ac.in,9057983225,VERIFIED
+477,25BCE10198,Ayush Pandey,Member,Block 4,205,Block 4,Raptors,CV26-TM-76342,ayush.25bce10198@vitbhopal.ac.in,9380133709,VERIFIED
+478,25BCY10040,Purva Pati,Leader,Special Block,313,Special Block,NeuroForge,CV26-TM-77459,purva.25bcy10040@vitbhopal.ac.in,9945632186,VERIFIED
+479,25BAI10135,Jayant Ved,Member,Block 3,B707,Block 3,NeuroForge,CV26-TM-77459,jayant.25bai10135@vitbhopal.ac.in,9203323393,VERIFIED
+480,25BAI0589,Manas Solanki,Member,Block 4,B605,Block 4,NeuroForge,CV26-TM-77459,manas.25bai10589@vitbhopal.ac.in,99265 89078,VERIFIED
+481,25BAI10523,Aditi Roy,Member,Special Block,313,Special block,NeuroForge,CV26-TM-77459,aditi.25bai10523@vitbhopal.ac.in,7371951047,VERIFIED
+482,25BAI10665,AYUSHI KUMARI,Member,Special Block,313,Special Block,NeuroForge,CV26-TM-77459,ayushi.25bai10665@vitbhopal.ac.in,7667737076,VERIFIED
+483,26BHI10051,Ayaan Ashfaque,Leader,Block 8,422,8-A,AETHER,CV26-TM-78068,ayaan.26bhi10051@vitbhopal.ac.in,7976405246,VERIFIED
+484,24BEY10023,Arpita Dubey,Leader,Girls Block 2,F-206,Girls Hostel Block 2 ,Bug Hunters,CV26-TM-78859,arpita.24bey10023@vitbhopal.ac.in,8770380881,VERIFIED
+485,24BCE11072,Arav Rai,Member,Block 6,A212,Block 6,Bug Hunters,CV26-TM-78859,arav.24bce11072@vitbhopal.ac.in,9892617678,VERIFIED
+486,24BSA10058,Somya Patel,Member,Block 2,F-206,Block 2,Bug Hunters,CV26-TM-78859,somya.24bsa10058@vitbhopal.ac.in,8839911606,VERIFIED
+487,24BEY10084,Prashant Kumar,Member,Block 6,D-203,Block 6,Bug Hunters,CV26-TM-78859,prashant.24bey10084@vitbhopal.ac.in,6299459296,VERIFIED
+488,24BEY10171,Gaurav Ekghare,Member,Block 6,A-212,Block 6,Bug Hunters,CV26-TM-78859,gaurav.24bey10171@vitbhopal.ac.in,9765570066,VERIFIED
+489,24BAI10553,Nikhil,Leader,Block 6,B310,Block 6,Quantum_Crew,CV26-TM-78867,nikhil.24bai10553@vitbhopal.ac.in,8168584891,VERIFIED
+490,24BAI10887,Mudit Jain,Member,Block 6,A-008,Block-6,Quantum_Crew,CV26-TM-78867,mudit.24bai10887@vitbhopal.ac.in,9461168417,VERIFIED
+491,24BCE11302,Anshul Saini,Member,Block 1,A-011,Block-1,Quantum_Crew,CV26-TM-78867,anshul.24bce11302@vitbhopal.ac.in,8433213265,VERIFIED
+492,24BCE11338,Abhinav Dubey,Member,Block 6,A-506,Block 6,Quantum_Crew,CV26-TM-78867,dubey.24bce11338@vitbhopal.ac.in,9238194843,VERIFIED
+493,26BAI10121,Rishabh Khandelwal,Leader,Block 7,A-217,Boys hostel block no-7A,QUANTUM CODERS,CV26-TM-80252,rishabh.26bai10121@vitbhopal.ac.in,9079801578,VERIFIED
+494,26BCE11431,Udaya chodhary,Member,Block 7,A-217,Boys hostel block no-7A ,QUANTUM CODERS,CV26-TM-80252,udaya.26bce11431@vitbhopal.ac.in,8218310581,VERIFIED
+495,26BCE10716,Shobhit pandey,Member,Block 7,A-217,Boys hostel block no-7A,QUANTUM CODERS,CV26-TM-80252,shobhit.26bce10716@vitbhopal.ac.in,9211742857,VERIFIED
+496,25BEC10085,Khanak Lohana,Member,Special Block,103,Spl Block,Blackout,CV26-TM-81943,khanak.25bec10085@vitbhopal.ac.in,9662426008,VERIFIED
+497,25BAI10399,Dheer Shah,Member,Block 4,A-403,Block4,Blackout,CV26-TM-81943,dheer.25bai10399@vitbhopal.ac.in,7715859874,VERIFIED
+498,25BSA10143,Anmaika Kumari,Member,Block 2,GB2:F412,Block 2,Blackout,CV26-TM-81943,anamika.25bse10143@vitbhopal.ac.in,9142399914,VERIFIED
+499,26BCE11681,VENKATESH KALYANE 26BCE11681,Leader,Block 8,204,Block 8-B,Panchayat,CV26-TM-83218,venkatesh.26bce11681@vitbhopal.ac.in,9823075005,VERIFIED
+500,26BMR10023,Aaryan Sharma,Member,Block 8,205,Block 8B,Panchayat,CV26-TM-83218,aaryan.26bmr10023@vitbhopal.ac.in,9175631443,VERIFIED
+501,26BHI10126,Vaibhav Sharma,Member,Block 8,204,Block 8b,Panchayat,CV26-TM-83218,vaibhav.26bhi10126@vitbhopal.ac.in,9258826044,VERIFIED
+502,26BCE11129,Sukhad Pandey,Member,Block 8,204,Block 8-B,Panchayat,CV26-TM-83218,sukhad.26bce11129@vitbhopal.ac.in,9565203506,VERIFIED
+503,26BCE10999,Kartikeya Gupta,Leader,Block 7,A302,Block 7,CodeHunters,CV26-TM-83287,kartikeya.26bce10999@vitbhopal.ac.in,9012538333,VERIFIED
+504,26MIM10031,Siddhant Bansal,Member,Block 7,A302,7,CodeHunters,CV26-TM-83287,siddhant.26mim10031@vitbhopal.ac.in,7723966562,VERIFIED
+505,26BEC10089,Nagesh Chandra Mishra,Leader,Block 8,225,8A,Byte Bandits,CV26-TM-84425,nagesh.26bec10089@vitbhopal.ac.in,7007199871,VERIFIED
+506,26BCE10227,Jahnvi Swarnkar,Member,Block 2,G-610,block 2,Byte Bandits,CV26-TM-84425,jahnvi.26bce10227@vitbhopal.ac.in,7970139339,VERIFIED
+507,26BCE11384,Shrishti Verma,Member,Block 2,B608,block 2,Byte Bandits,CV26-TM-84425,shrishti.26bce11384@vitbhopal.ac.in,9559525958,VERIFIED
+508,26BCE10989,Vishwesh Nemade,Member,Block 7,506,7A,Byte Bandits,CV26-TM-84425,vishwesh.26bce10989@vitbhopal.ac.in,9200241935,VERIFIED
+509,26BEC10088,Harsh Kumar,Member,Block 8,215,8A,Byte Bandits,CV26-TM-84425,harsh.26bec10088@vitbhopal.ac.in,7309310769,VERIFIED
+510,26BCY10031,Dhairya singh dhaila,Leader,Block 8,A-527,8A,Byte forge,CV26-TM-86767,dhairya.26bcy10031@vitbhopal.ac.in,8368881466,VERIFIED
+511,26BAI10715,Anshika kumari,Member,Block 2,D601,Block 2,Byte forge,CV26-TM-86767,anshika.26bai10715@vitbhopal.ac.in,9325058224,VERIFIED
+512,26MIP10057,Jiya porwal,Member,Block 2,D603,Block 2,Byte forge,CV26-TM-86767,jiya.26mip10057@vitbhopal.ac.in,9462066867,VERIFIED
+513,26BCE10432,Krishna sharma,Member,Block 8,A-541,Block 8A,Byte forge,CV26-TM-86767,krishna.26bce10432@vitbhopal.ac.in,8319857905,VERIFIED
+514,26BCE11720,Priyansh agarwal,Member,Block 8,A-527,Block 8A,Byte forge,CV26-TM-86767,priyansh.26bce11720@vitbhopal.ac.in,7415639767,VERIFIED
+515,26BCE10585,Aditya Garg,Leader,Block 8,B115,Block 8,Mini coders,CV26-TM-87338,aditya.26bce10585@vitbhopal.ac.in,9685862324,VERIFIED
+516,26BCE11425,Ratna Karva,Member,Block 8,A024,Block 8 A,Mini coders,CV26-TM-87338,ratna.26bce11425@vitbhopal.ac.in,9782222108,VERIFIED
+517,26BCE10627,Prakhar Joshi,Member,Block 8,A024,Block 8 A ,Mini coders,CV26-TM-87338,prakhar.26bce10627@vitbhopal.ac.in,9425741805,VERIFIED
+518,26BAI10278,Aaska Sah,Leader,Girls Block 2,B512,Girls Block 2,Hao team,CV26-TM-87939,aaska.26bai10278@vitbhopal.ac.in,8610168820,VERIFIED
+519,26BCE11202,Juli Solanki,Member,Girls Block 2,C602,Girls Block 2,Hao team,CV26-TM-87939,juli.26bce11202@vitbhopal.ac.in,9575358482,VERIFIED
+520,26BAI10339,Arham Pathan,Member,Block 8,307,Block 8A,Hao team,CV26-TM-87939,arham.26bai10339@vitbhopal.ac.in,8305097171,VERIFIED
+521,26BAI10683,Arsh Nema,Member,Block 8,436,Block 8A,Hao team,CV26-TM-87939,arsh.26bai10683@vitbhopal.ac.in,8962328204,VERIFIED
+522,26BCE11007,Tejash Anuraag,Leader,Block 7,108,block 7,Lupin,CV26-TM-88811,tejash.26bce11007@vitbhopal.ac.in,6398724341,VERIFIED
+523,26MIP10025,shreya bhardwaj,Member,Block 2,605,block 2 ,Lupin,CV26-TM-88811,shreya.26mip10025@vitbhopal.ac.in,9269463873,VERIFIED
+524,26BCE10356,bhavya barodia,Member,Block 7,105,block 7,Lupin,CV26-TM-88811,bhavya.26bce10356@vitbhopal.ac.in,7014640363,VERIFIED
+525,26BCE10893,pranjal gupta,Member,Block 7,106,block 7,Lupin,CV26-TM-88811,pranjal.26bce10893@vitbhopal.ac.in,8920686559,VERIFIED
+526,25BCE10202,Sankalp Srivastava,Leader,Block 4,B011,Block 4,NIMBUS_011,CV26-TM-89207,sankalp.25bce10202@vitbhopal.ac.in,9335705861,VERIFIED
+527,25BCE10200,Shaurya Thapa,Member,Block 4,B011,Block 4,NIMBUS_011,CV26-TM-89207,shaurya.25bce10200@vitbhopal.ac.in,6232622168,VERIFIED
+528,25BAI10063,Vedant Tomar,Member,Block 4,B011,Block 4,NIMBUS_011,CV26-TM-89207,vedant.25bai10063@vitbhopal.ac.in,6397281913,VERIFIED
+529,26BCE10070,Anushree Mishra,Leader,Block 2,A512,Block 2,Error Hunters,CV26-TM-89412,anushree.26bce10070@vitbhopal.ac.in,+91 81302 96125,VERIFIED
+530,26BCE10259,Shravya Mishra,Member,Block 2,A513,Block 2,Error Hunters,CV26-TM-89412,shravya.26bce10259@vitbhopal.ac.in,+91 87963 75037,VERIFIED
+531,26BCE10423,Prerna Kumari,Member,Block 2,E602,Block 2,Error Hunters,CV26-TM-89412,prerna.26bce10423@vitbhopal.ac.in,+91 78589 63416,VERIFIED
+532,25BCY10222,MANISH BURDAK,Leader,Block 1,A416,1,Vertex,CV26-TM-89688,manish.25bcy10222@vitbhopal.ac.in,9351703630,VERIFIED
+533,26BAI10365,RAJ SAINI,Member,Block 8,B-224,8,Vertex,CV26-TM-89688,raj.26bai10365@vitbhopal.ac.in,8690422242,VERIFIED
+534,25BCE10769,DIVY JINDAL,Member,Block 1,A710,1,Vertex,CV26-TM-89688,divy.25bce10769@vitbhopal.ac.in,7880294687,VERIFIED
+535,25BCE10950,Vivek Yadav,Member,Block 1,A624,1,Vertex,CV26-TM-89688,vivek.25bce10950@vitbhopal.ac.in,9306607109,VERIFIED
+536,25BCG10017,Harshvardhan,Member,Block 1,A710,1,Vertex,CV26-TM-89688,harshvardhan.25bcg10017@vitbhopal.ac.in,9145995903,VERIFIED
+537,25BAI10759,Amit kumar,Leader,Block 5,A402,Block 5,Zekoy,CV26-TM-90081,amit.25bai10759@vitbhopal.ac.in,7707811249,VERIFIED
+538,25BCY10119,John Varghese,Member,Block 5,A402,Block 5,Zekoy,CV26-TM-90081,john.25bcy10119@vitbhopal.ac.in,9446904484,VERIFIED
+539,25BCG10026,Rishabh Nirmalkar,Member,Block 5,A402,Block 5,Zekoy,CV26-TM-90081,rishabh.25bcg10026@vitbhopal.ac.in,90987 97015,VERIFIED
+540,25BAI10108,Aryan Srivastava,Member,Block 4,210 A,4,Team_VITBuilders,CV26-TM-90773,aryan.25bai10108@vitbhopal.ac.in,7599056492,VERIFIED
+541,25BAI10104,Aarjav Jain,Member,Block 4,B-511,4,Team_VITBuilders,CV26-TM-90773,aarjav.25bai10104@vitbhopal.ac.in,7597222005,VERIFIED
+542,25BCE10099,Aarav Sciju,Member,Block 4,B-511,4,Team_VITBuilders,CV26-TM-90773,aarav.25bce10099@vitbhopal.ac.in,9023107156,VERIFIED
+543,26BAI10643,Janhvi Kapadnis,Leader,Block 2,D 405,Block 2,3 TITANS,CV26-TM-91072,janhvi.26bai10643@vitbhopal.ac.in,7028971772,VERIFIED
+544,26BAI10545,Diksha Rathore,Member,Block 2,D 404,Block 2,3 TITANS,CV26-TM-91072,diksha.26bai10545@vitbhopal.ac.in,6307162950,VERIFIED
+545,26BCE10869,Manjima Chaudhuri,Leader,Girls Block 2,H515,Block 2 girls,TECHLOOP HUB,CV26-TM-91952,manjima.26bce10869@vitbhopal.ac.in,8282882666,VERIFIED
+546,26BCE11300,Lav Sahai,Member,Block 8,405,Block  8B boys,TECHLOOP HUB,CV26-TM-91952,lav.26bce11300@vitbhopal.ac.in,9696105005,VERIFIED
+547,26BCE11056,Ishita verma,Member,Block 2,D509,Block 2,TECHLOOP HUB,CV26-TM-91952,ishita.26bce11056@vitbhopal.ac.in,9161516516,VERIFIED
+548,26MIM10188,Jaydeep Gupta,Member,Block 7,105,Block 7 Aboys,TECHLOOP HUB,CV26-TM-91952,jaydeep.26mim10188@vitbhopal.ac.in,9027619003,VERIFIED
+549,25BEC10041,Anshik Panda,Leader,Block 4,A201,BLOCK 4,Byte Code,CV26-TM-92781,anshik.25bec10041@vitbhopal.ac.in,9348896603,VERIFIED
+550,25BAI11387,Sagnik Adhikari,Member,Block 4,A201,BLOCK 4,Byte Code,CV26-TM-92781,sagnik.25bai11387@vitbhopal.ac.in,9108421256,VERIFIED
+551,25BAI10840,Nimit Jain,Member,Block 4,A201,Block 4,Byte Code,CV26-TM-92781,nimit.25bai10840@vitbhoapl.ac.in,7300165052,VERIFIED
+552,25BCY10105,Pushkara Bhardwaj,Member,Block 4,A201,Block 4,Byte Code,CV26-TM-92781,pushkara.25bcy10105@vitbhopal.ac.in,9148807697,VERIFIED
+553,26BAS10072,akshat shrivastava,Leader,Block 8,B-043,8B,CODEMANIA,CV26-TM-92947,akshat.26bas10072@vitbhopal.ac.in,7303420010,VERIFIED
+554,26BCE10957,Sachin bharadwaj,Member,Block 8,A-626,8A,CODEMANIA,CV26-TM-92947,sachin.26bce@vitbhopal.ac.in,9473442958,VERIFIED
+555,26BCY10023,Shaurya soam,Leader,Block 7,A417,7A,Runtime terrors,CV26-TM-93457,shaurya.26bcy10023@vitbhopal.ac.in,8587054841,VERIFIED
+556,26BAS10006,Sujash bengani,Member,Block 7,A403,7A,Runtime terrors,CV26-TM-93457,+91 78598 73171,sujash.26bas10006@vitbhopal.ac.in,VERIFIED
+557,26BCY10019,Daksh jain,Member,Block 7,A404,7A,Runtime terrors,CV26-TM-93457,+91 96941 44774,daksh.26bcy10019@vitbhopal.ac.in,VERIFIED
+558,26BAI10998,Kritanksh gupta,Member,Block 7,A404,7A,Runtime terrors,CV26-TM-93457,+91 87964 62255,kritanksh.26bai10998@vitbhopal.ac.in,VERIFIED
+559,26BCE10443,Divyansh Agarwal,Leader,Block 8,A229,Block 8A,Optic X,CV26-TM-93571,divyansh.26bce10443@vitbhopal.ac.in,9251241159,VERIFIED
+560,26BCE11512,Priyanshu Krishnan,Member,Block 8,A437,Block 8A,Optic X,CV26-TM-93571,priyanshu.26bce11512@vitbhopal.ac.in,87997 24830,VERIFIED
+561,26MIM10190,Mende Vivek,Member,Block 8,A343,Block 8A,Optic X,CV26-TM-93571,mende.26mim10190@vitbhopal.ac.in,81064 49170,VERIFIED
+562,26BCE11126,Garvit Bansal,Member,Block 8,A210,Block 8A,Optic X,CV26-TM-93571,garvit26bce11126@vitbhopal.ac.in,78520 25296,VERIFIED
+563,26BAI10232,Chaitanya Agarwal,Leader,Block 8,612,8-A,init to win it,CV26-TM-93872,chaitanya.26bai10232@vitbhopal.ac.in,8980019756,VERIFIED
+564,26BCE10060,Aarush Sharma,Member,Block 8,623,8-A,init to win it,CV26-TM-93872,aarush.26bce10060@vitbhopal.ac.in,8273675256,VERIFIED
+565,26BCY10109,Dewansh Dilip Lohakare,Member,Block 8,614,8-A,init to win it,CV26-TM-93872,dewansh.26bcy10109@vitbhopal.ac.in,7559407203,VERIFIED
+566,26BCE10140,Srikirti Bikram Paul,Member,Block 8,036,8-A,init to win it,CV26-TM-93872,srikirti.26bce10140@vitbhopal.ac.in,9830073197,VERIFIED
+567,26BAI10550,Puneet Sharma,Member,Block 8,617,8-A,init to win it,CV26-TM-93872,puneet.26bai10550@vitbhopal.ac.in,9355753848,VERIFIED
+568,26BCY10086,Mannat Gupta,Leader,Block 7,B111,Block 7,The Mavricks,CV26-TM-93975,mannat.26bcy10086@vitbhopal.ac.in,9131307236,VERIFIED
+569,26BAI11076,Harshwardhan Chaudhary,Member,Block 7,111,7b,The Mavricks,CV26-TM-93975,harshaardhan.26bai11076@vitbhopal.ac.in,9425845144,VERIFIED
+570,26BAC10039,jigyasa sharma,Leader,Girls Block 2,C603,girls block 2,YUKTRIX,CV26-TM-94068,jigyasa.26bac10039@vitbhopal.ac.in,9458234053,VERIFIED
+571,26BAI11065,Tanul sakalley,Member,Girls Block 2,C603,girls block 2 ,YUKTRIX,CV26-TM-94068,tanul.26bai11065@vitbhopal.ac.in,7489043330,VERIFIED
+572,26BCE10483,Inika Mohile,Leader,Block 2,D 413,Block2,404 Braincells,CV26-TM-94307,inika.26bce10483@vitbhopal.ac.in,7830168944,VERIFIED
+573,26BCE10489,Drishti Ray,Member,Block 2,D 406,Block 2,404 Braincells,CV26-TM-94307,drishti.26bce10489@vitbhopal.ac.in,8809958091,VERIFIED
+574,25BEC10091,SUBHASREE DALAI,Leader,Block 2,G406,Block 2,Synaptech,CV26-TM-94952,subhasree.25bec10091@vitbhopal.ac.in,9993345352,VERIFIED
+575,25BEC10066,RAJAT YADAV,Member,Block 5,A213,Block 5,Synaptech,CV26-TM-94952,rajat.25bec10066@vitbhopal.ac.in,9214761530,VERIFIED
+576,25BEC10086,Aayushi Singh,Member,Block 2,G408,Block 2,Synaptech,CV26-TM-94952,aayushi.25bec10086@vitbhopal.ac.in,9341478509,VERIFIED
+577,25BEC10097,Pankaj kumar patel,Member,Block 3,A213,Block 3,Synaptech,CV26-TM-94952,pankaj.25bec10097@vitbhopal.ac.in,7607495826,VERIFIED
+578,25BEC10094,KRISHNAKANT GUPTA,Member,Block 5,A101,Block 5,Synaptech,CV26-TM-94952,krishnakant.25bec10094@vitbhopal.ac.in,7307452719,VERIFIED
+579,26BCE10605,YASHRAJ SINGH,Leader,Block 8,310,8B,SIREX,CV26-TM-95476,yashraj.26bce10605@vitbhopal.ac.in,8290918700,VERIFIED
+580,26BCE10557,UTPAL CHAUDHARY,Member,Block 8,310,8B,SIREX,CV26-TM-95476,utpal.26bce10557@vitbhopal.ac.in,9997848327,VERIFIED
+581,26BCE11636,ROHIT DEORE,Member,Block 8,312,8B,SIREX,CV26-TM-95476,rohit.26bce11636@vitbhopal.ac.in,9373328368,VERIFIED
+582,26BAI10149,KRISH GOYAL,Member,Block 8,312,8B,SIREX,CV26-TM-95476,krish.26bai10149@vitbhopal.ac.in,8264037225,VERIFIED
+583,26MIM10228,ARYAN SINGH,Member,Block 8,310,8B,SIREX,CV26-TM-95476,aryan.26mim10228@vitbhopal.ac.in,9153120029,VERIFIED
+584,26BCE11214,Kanishk Singh Tomar,Leader,Block 8,208,Block 8A,The Craters,CV26-TM-95760,kanishk.26bce11214@vitbhopal.ac.in,6266204445,VERIFIED
+585,26BCE10001,Tejasv Pratap Singh,Member,Block 8,218,Block 8A,The Craters,CV26-TM-95760,tejasv.26bce10001@vitbhopal.ac.in,7380935475,VERIFIED
+586,26BAI10911,Divyansh Sharma,Member,Block 8,218,Block 8A,The Craters,CV26-TM-95760,divyansh.26bai10911@vitbhopal.ac.in,9317700849,VERIFIED
+587,26BCE10017,Aditya Pratap Singh,Member,Block 8,218,Block 8A,The Craters,CV26-TM-95760,aditya.26bce10017@vitbhopal.ac.in,8299152108,VERIFIED
+588,26BCE10670,Bhavya Kaushik,Member,Block 8,210,Block 8b,Iron legions,CV26-TM-96001,bhavya.26bce10670@vitbhopal.ac.in,8595833887,VERIFIED
+589,26BCE11125,Vanshika kathuria,Member,Block 2,B-504,Block 2,Iron legions,CV26-TM-96001,vanshika.26bce11125@vitbhopal.ac.in,9871121675,VERIFIED
+590,26BCE11070,Nehal sabharwal,Member,Block 2,C-508,Block 2,Iron legions,CV26-TM-96001,nehal.26bce11070@vitbhopal.ac.in,8882622782,VERIFIED
+591,24BAI10546,Anshuman Singh,Leader,Block 6,D207,Block 6,Castled Daemons,CV26-TM-96192,anshuman.24bai10546@vitbhopal.ac.in,8303011213,VERIFIED
+592,24BAI10593,Rishi Raj,Member,Block 6,D207,Block 6,Castled Daemons,CV26-TM-96192,rishi.24bai10593@vitbhopal.ac.in,9728106776,VERIFIED
+593,24BSA10101,Akshat Kumar Singh,Member,Block 6,D207,Block 6 ,Castled Daemons,CV26-TM-96192,akshat.24bsa10101@vitbhopal.ac.in,9336490596,VERIFIED
+594,24BAI10672,Navjot Singh Juneja,Member,Block 6,D207,Block 6,Castled Daemons,CV26-TM-96192,navjot.24bai10672@vitbhopal.ac.in,7725895035,VERIFIED
+595,26BAS10001,KISHORE S,Leader,Block 7,B016,Block 7,Delulu Demons,CV26-TM-96227,kishore.26bas10001@vitbhopal.ac.in,7708571001,VERIFIED
+596,26BHI10114,RAVEENA N,Member,Block 2,B313,Block 2,Delulu Demons,CV26-TM-96227,raveena.26bhi10114@vitbhopal.ac.in,8015089843,VERIFIED
+597,26MEI10009,SRI SELSIYA R,Member,Block 2,E607,Block 2,Delulu Demons,CV26-TM-96227,sri.26mei10009@vitbhopal.ac.in,9361836587,VERIFIED
+598,26MEI10033,K S M KISHINDRA,Member,Block 8,B104,Block 8,Delulu Demons,CV26-TM-96227,kishindra.26mei10033@vitbhopal.ac.in,8072785105,VERIFIED
+599,25BAI11461,Deepak Kumar,Leader,Block 5,A-704,Block 5,ATHERION-FORGE07,CV26-TM-96459,deepak.25bai11461@vitbhopal.ac.in,9835491097,VERIFIED
+600,25BAI10256,Sumed Kumar,Member,Block 4,A-207,Block 4,ATHERION-FORGE07,CV26-TM-96459,sumed.25bai10256@vitbhopal.ac.in,9263662102,VERIFIED
+601,25BAI10997,Raj Singh,Member,Block 5,B-508,Block 5,ATHERION-FORGE07,CV26-TM-96459,raj.25bai10997@vitbhopal.ac.in,9905312975,VERIFIED
+602,25BAI111427,Suryadeep Choudhury,Member,Block 5,B-508,Block 5,ATHERION-FORGE07,CV26-TM-96459,suryadeep.25bai11427@vitbhopal.ac.in,9220509774,VERIFIED
+603,25BCE10340,Ojasv Choubey,Member,Block 3,A-705,Block 3,ATHERION-FORGE07,CV26-TM-96459,ojasv.25bce10340@vitbhopal.ac.in,7441115611,VERIFIED
+604,25BAS10084,Amit Jadhav,Leader,Block 1,A-522,Block 1,Mobius,CV26-TM-96974,jadhav.25bas10084@vitbhopal.ac.in,9921551921,VERIFIED
+605,25BCE11105,rudra kumar Shrivastava,Member,Block 3,A-710,Bllock-3,Mobius,CV26-TM-96974,rudra.25bce11105@vitbhopal.ac.in,7999776571,VERIFIED
+606,25BCE11045,Harsh Agarwal,Member,Block 3,A-710,Block-3,Mobius,CV26-TM-96974,harsh.25bce11045@vitbhopal.ac.in,99832 73690,VERIFIED
+607,25BCY10223,Lokendra katariya,Member,Block 1,A-416,Block-1,Mobius,CV26-TM-96974,lokendra.25bcy10223@vitbhopal.ac.in,80002 32837,VERIFIED
+608,25BAI10845,Suryansh  Pratap Singh,Member,Block 1,A-522,Block 1,Mobius,CV26-TM-96974,suryansh.25bai10845@vitbhopal.ac.in,8400794211,VERIFIED
+609,25MIP10004,VAISHNAVI MISHRA,Leader,Girls Block 1,B 455,Girls Block 1,StellarieX,CV26-TM-97476,vaishnavi.25mip10004@vitbhopal.ac.in,8076128393,VERIFIED
+610,25BAI11468,Md Jahiruddin Ahmed,Member,Block 5,B 302,Block 5,StellarieX,CV26-TM-97476,jahiruddin.25bai11468@vitbhopal.ac.in,7640858148,VERIFIED
+611,25MIP10101,Shivansh Sahni,Member,Block 5,A 402,Block 5,StellarieX,CV26-TM-97476,shivansh.25mip10101@vitbhopal.ac.in,7804877511,VERIFIED
+612,26BCE10840,Vaibhav Sharma,Leader,Block 8,003,8-B,Binary duo,CV26-TM-98308,vaibhav.26bce10840@vitbhopal.ac.in,8827211402,VERIFIED
+613,26BHI10065,Pranjal Gupta,Member,Block 8,326,8-B,Binary duo,CV26-TM-98308,pranjal26bhi10065@vitbhopal.ac.in,8595854148,VERIFIED
+614,26BAI10992,Kavish deshwal,Leader,Block 8,109,8B,Zenith,CV26-TM-98886,kavish.26bai10992@vitbhopal.ac.in,917015350186,VERIFIED
+615,26MIP10076,Vanshul Gandhi,Member,Block 8,115,8B,Zenith,CV26-TM-98886,vanshul.26mip10076@vitbhopal.ac.in,9301463643,VERIFIED
+616,26BCE10612,Anshpreet singh,Member,Block 8,110,8B,Zenith,CV26-TM-98886,anspreet.26bce10612@vitbhopal.ac.in,9555530207,VERIFIED
+617,26MIB10076,Devvansh choudhary,Member,Block 8,108,8B,Zenith,CV26-TM-98886,devvansh.26mib10076@vitbhopal.ac.in,8279690255,VERIFIED
+618,26BCE10102,Mohit,Member,Block 8,108,8B,Zenith,CV26-TM-98886,mohit.26bce10102@vitbhopal.ac.in,9034397617,VERIFIED
+619,25BCY10179,Ashutosh Pratap Singh,Leader,Block 5,A304,Block 5,Commit to the Summit,CV26-TM-99439,ashutosh.25bcy10179@vitbhopal.ac.in,8922908944,VERIFIED
+620,25BAI10693,Aryan Raj,Member,Block 5,A611,5,Commit to the Summit,CV26-TM-99439,aryan.25bai10693@vitbhopal.ac.in,8969278778,VERIFIED
+621,25BCY10268,Jaiyansh Dhaulakhandi,Member,Block 5,A703,5,Commit to the Summit,CV26-TM-99439,jaiyansh.25bcy10268@vitbhopal.ac.in,9410332063,VERIFIED
+622,25BAI10797,Gaurav Tiwari,Member,Block 5,A703,5,Commit to the Summit,CV26-TM-99439,gaurav.25bai10797@vitbhopal.ac.in,7898871725,VERIFIED
+623,25BCE11320,Atharv Singh Raghuvanshi,Member,Block 5,A304,5,Commit to the Summit,CV26-TM-99439,atharv.25bce11320@vitbhopal.ac.in,7651978852,VERIFIED
+624,24BCY10084,VARNIKA BANERJEE,Leader,Girls Block 2,H002,Girls Block 2,NEXUS,CV26-TM-99829,varnika.24bcy10084@vitbhopal.ac.in,+917349634477,VERIFIED
+625,24BSA10020,Sarika,Member,Girls Block 2,G013,Girls Block 2,NEXUS,CV26-TM-99829,sarika.24bsa10020@vitbhopal.ac.in,7876408135,VERIFIED
+626,24BAI10734,Abhinav Saxena,Member,Block 6,C512,Boys Block 6,NEXUS,CV26-TM-99829,abhinav.24bai10734@vitbhopal.ac.in,6284864855,VERIFIED
+627,24BAI10674,Riddhi Sharma,Member,Girls Block 2,G013,Girls Block 2,NEXUS,CV26-TM-99829,riddhi.24bai10674@vitbhopal.ac.in,7505309910,VERIFIED
