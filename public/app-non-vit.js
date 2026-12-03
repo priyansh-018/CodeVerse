@@ -106,31 +106,54 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 // Cloudflare Turnstile explicit callback
-window.onloadTurnstileCallback = function () {
+function initTurnstile() {
   const container = document.getElementById('cf-turnstile-container');
-  if (!container || !window.turnstile) return;
+  if (!container) return;
 
   const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-  // Use Cloudflare's official always-pass test key on localhost to prevent domain mismatch "Troubleshoot" error
+  // Use Cloudflare's official always-pass test key on localhost to prevent domain mismatch errors
   const sitekey = isLocal
     ? '1x00000000000000000000AA'
-    : ((state.hackathonConfig && state.hackathonConfig.turnstileSiteKey) || '0x4AAAAAAFe4Z-FGGrCOS8QK');
+    : ((state.hackathonConfig && state.hackathonConfig.turnstileSiteKey) || '0x4AAAAAAGeQ0mqifJUEwxR7');
 
-  try {
-    state.turnstileWidgetId = turnstile.render('#cf-turnstile-container', {
-      sitekey: sitekey,
-      theme: 'dark',
-      callback: function (token) {
-        const input = document.getElementById('turnstile-token');
-        if (input) input.value = token;
-      },
-      'error-callback': function () {
-        console.warn('Turnstile widget failed to load challenge');
+  const renderWidget = () => {
+    if (window.turnstile && typeof window.turnstile.render === 'function') {
+      if (state.turnstileWidgetId !== null) {
+        try { window.turnstile.remove(state.turnstileWidgetId); } catch (e) {}
+        state.turnstileWidgetId = null;
       }
-    });
-  } catch (err) {
-    console.warn('Turnstile render exception:', err);
-  }
+      try {
+        state.turnstileWidgetId = turnstile.render('#cf-turnstile-container', {
+          sitekey: sitekey,
+          action: 'send-otp',
+          theme: 'dark',
+          callback: function (token) {
+            const input = document.getElementById('turnstile-token');
+            if (input) input.value = token;
+          },
+          'expired-callback': function () {
+            const input = document.getElementById('turnstile-token');
+            if (input) input.value = '';
+          },
+          'error-callback': function () {
+            const input = document.getElementById('turnstile-token');
+            if (input) input.value = '';
+            console.warn('Turnstile widget failed to load challenge');
+          }
+        });
+      } catch (err) {
+        console.warn('Turnstile render exception:', err);
+      }
+    } else {
+      setTimeout(renderWidget, 250);
+    }
+  };
+
+  renderWidget();
+}
+
+window.onloadTurnstileCallback = function () {
+  initTurnstile();
 };
 
 /**
@@ -142,6 +165,7 @@ async function loadHackathonConfig() {
     const data = await res.json();
     if (data.success && data.config) {
       state.hackathonConfig = data.config;
+      initTurnstile();
       if (data.config.foodDetails && data.config.foodDetails.dinnerFeePerPerson) {
         DINNER_FEE_PER_PERSON = data.config.foodDetails.dinnerFeePerPerson;
       }
@@ -517,7 +541,12 @@ async function handleSendOtp() {
   }
 
   // Turnstile token check
-  const turnstileToken = document.getElementById('turnstile-token')?.value;
+  const tokenInput = document.getElementById('turnstile-token');
+  const turnstileToken = tokenInput?.value;
+  if (!turnstileToken && window.turnstile && document.getElementById('cf-turnstile-container')) {
+    showToast('Please complete the security verification before requesting an OTP.', 'warning');
+    return;
+  }
 
   btn.disabled = true;
   btn.textContent = 'Sending...';
@@ -548,6 +577,10 @@ async function handleSendOtp() {
       statusEl.style.color = '#ef4444';
     }
   } finally {
+    if (window.turnstile && state.turnstileWidgetId !== null) {
+      try { window.turnstile.reset(state.turnstileWidgetId); } catch (e) {}
+    }
+    if (tokenInput) tokenInput.value = '';
     btn.disabled = false;
     btn.textContent = 'Resend OTP';
   }

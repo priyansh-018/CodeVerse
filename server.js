@@ -187,7 +187,7 @@ const HACKATHON_CONFIG = {
  * In development, if test keys are used (e.g. 1x0000000000000000000000000000000AA),
  * Cloudflare's server validates and passes automatically.
  */
-async function verifyTurnstileToken(token, remoteIp) {
+async function verifyTurnstileToken(token, remoteIp, expectedAction = 'send-otp') {
   const secretKey = process.env.TURNSTILE_SECRET_KEY;
 
   if (!secretKey) {
@@ -195,7 +195,7 @@ async function verifyTurnstileToken(token, remoteIp) {
     return { success: true, devMode: true };
   }
 
-  if (!token || typeof token !== 'string' || !token.trim()) {
+  if (typeof token !== 'string' || !token.trim() || token.trim().length > 2048) {
     return {
       success: false,
       error: 'Security verification required: Please complete the Cloudflare bot verification check before requesting an OTP.'
@@ -205,7 +205,14 @@ async function verifyTurnstileToken(token, remoteIp) {
   const isLocal = !remoteIp || remoteIp === '127.0.0.1' || remoteIp === '::1' || remoteIp === '::ffff:127.0.0.1';
   const effectiveSecret = (isLocal || token.startsWith('XXXX.'))
     ? '1x0000000000000000000000000000000AA'
-    : (secretKey ? secretKey.trim() : '1x0000000000000000000000000000000AA');
+    : secretKey.trim();
+
+  const expectedHostnames = new Set(
+    (process.env.TURNSTILE_HOSTNAMES || '')
+      .split(',')
+      .map(h => h.trim().toLowerCase())
+      .filter(Boolean)
+  );
 
   try {
     const formData = new URLSearchParams();
@@ -220,12 +227,24 @@ async function verifyTurnstileToken(token, remoteIp) {
       headers: {
         'Content-Type': 'application/x-www-form-urlencoded'
       },
+      signal: AbortSignal.timeout(10000),
       body: formData.toString()
     });
 
+    if (!cfRes.ok) {
+      throw new Error(`siteverify HTTP ${cfRes.status}`);
+    }
+
     const cfData = await cfRes.json();
-    if (!cfData.success) {
-      console.warn('[TURNSTILE VERIFY FAILED]:', cfData['error-codes'] || cfData);
+    const actionValid = !expectedAction || !cfData.action || cfData.action === expectedAction;
+    const hostnameValid = isLocal || expectedHostnames.size === 0 || (cfData.hostname && expectedHostnames.has(cfData.hostname.toLowerCase()));
+
+    if (!cfData.success || !actionValid || !hostnameValid) {
+      console.warn('[TURNSTILE VERIFY FAILED]:', {
+        errors: cfData['error-codes'] || [],
+        action: cfData.action,
+        hostname: cfData.hostname
+      });
       if (isLocal) {
         console.warn('[TURNSTILE LOCAL DEV] Permitting local development request.');
         return { success: true, devMode: true };
@@ -471,6 +490,7 @@ app.put('/api/team/update', async (req, res) => {
 app.post('/api/send-otp', otpLimiter, async (req, res) => {
   try {
     const { email, turnstileToken } = req.body;
+    const cfToken = turnstileToken || req.body['cf-turnstile-response'];
     if (!email || !email.trim()) {
       return res.status(400).json({ success: false, error: 'Email is required.' });
     }
@@ -480,7 +500,7 @@ app.post('/api/send-otp', otpLimiter, async (req, res) => {
     }
 
     // Cloudflare Turnstile anti-bot verification
-    const turnstileCheck = await verifyTurnstileToken(turnstileToken, req.ip);
+    const turnstileCheck = await verifyTurnstileToken(cfToken, req.ip, 'send-otp');
     if (!turnstileCheck.success) {
       return res.status(403).json({
         success: false,
@@ -1261,10 +1281,6 @@ app.all(['/api/admin/teams/:id/update', '/api/admin/teams/:id'], requireAdminAut
 });
 
 /**
- * GET /api/admin/export
- * Download all registered teams as CSV.
- */
-/**
  * GET /api/admin/export (and /api/admin/export-excel)
  * Download all registered teams as a professional, multi-sheet formatted Excel workbook (.xlsx).
  */
@@ -1437,91 +1453,6 @@ app.post('/api/admin/settings/registration-deadline', requireAdminAuth, async (r
     });
   } catch (err) {
     res.status(400).json({ success: false, error: err.message });
-  }
-});
-
-/**
- * Seed initial sample teams if empty (for convenient demoing)
- */
-app.post('/api/admin/seed-demo', requireAdminAuth, async (req, res) => {
-  try {
-    const sampleTeams = [
-      {
-        teamName: 'CyberKnights',
-        track: 'Cybersecurity & Cloud Resilience',
-        projectTitle: 'Zero-Trust Distributed Auth Gateway',
-        members: [
-          { fullName: 'Ananya Deshmukh', regNumber: '22BCS1001', collegeEmail: 'ananya.d@univ.ac.in', phone: '9820112345', isLeader: true },
-          { fullName: 'Devansh Roy', regNumber: '22BCS1045', collegeEmail: 'devansh.r@univ.ac.in', phone: '9820112346', isLeader: false },
-          { fullName: 'Meera Iyer', regNumber: '22BCS1089', collegeEmail: 'meera.i@univ.ac.in', phone: '9820112347', isLeader: false },
-          { fullName: 'Kabir Singhania', regNumber: '22BCS1120', collegeEmail: 'kabir.s@univ.ac.in', phone: '9820112348', isLeader: false }
-        ],
-        payment: {
-          paymentMethod: 'UPI',
-          utrNumber: '428910482910',
-          transactionDate: '2026-10-03',
-          amountPaid: 600,
-          status: 'VERIFIED'
-        }
-      },
-      {
-        teamName: 'NeuralNexus',
-        track: 'AI & Intelligent Systems',
-        projectTitle: 'Multimodal Vision Diagnostic Copilot',
-        members: [
-          { fullName: 'Vikramaditya Rao', regNumber: '21BCE2001', collegeEmail: 'vikram.rao@univ.ac.in', phone: '9876500001', isLeader: true },
-          { fullName: 'Sanya Mirza', regNumber: '21BCE2002', collegeEmail: 'sanya.m@univ.ac.in', phone: '9876500002', isLeader: false },
-          { fullName: 'Tanmay Bhatt', regNumber: '21BCE2003', collegeEmail: 'tanmay.b@univ.ac.in', phone: '9876500003', isLeader: false },
-          { fullName: 'Ayesha Kapoor', regNumber: '21BCE2004', collegeEmail: 'ayesha.k@univ.ac.in', phone: '9876500004', isLeader: false },
-          { fullName: 'Zaid Khan', regNumber: '21BCE2005', collegeEmail: 'zaid.k@univ.ac.in', phone: '9876500005', isLeader: false }
-        ],
-        payment: {
-          paymentMethod: 'Bank Transfer',
-          utrNumber: 'CMS981240182',
-          transactionDate: '2026-10-04',
-          amountPaid: 600,
-          status: 'PENDING_VERIFICATION'
-        }
-      }
-    ];
-
-    const results = [];
-    for (const t of sampleTeams) {
-      try {
-        const team = await db.createTeam({
-          teamName: t.teamName,
-          track: t.track,
-          projectTitle: t.projectTitle,
-          members: t.members
-        });
-
-        if (t.payment) {
-          await db.submitPayment({
-            registrationId: team.registration_id,
-            paymentMethod: t.payment.paymentMethod,
-            utrNumber: t.payment.utrNumber,
-            transactionDate: t.payment.transactionDate,
-            amountPaid: t.payment.amountPaid,
-            proofFilePath: null
-          });
-
-          if (t.payment.status === 'VERIFIED') {
-            await db.updatePaymentStatus({
-              registrationId: team.registration_id,
-              status: 'VERIFIED',
-              adminNotes: 'Verified via bank ledger'
-            });
-          }
-        }
-        results.push(team.registration_id);
-      } catch (e) {
-        // Ignored if already seeded
-      }
-    }
-
-    res.json({ success: true, message: `Seeded ${results.length} demo teams.`, teams: results });
-  } catch (err) {
-    res.status(500).json({ success: false, error: err.message });
   }
 });
 

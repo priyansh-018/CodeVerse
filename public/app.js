@@ -94,7 +94,7 @@ function initTurnstile() {
   const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
   const siteKey = isLocal 
     ? '1x00000000000000000000AA' 
-    : ((state.hackathonConfig && state.hackathonConfig.turnstileSiteKey) || '0x4AAAAAAFe4Z-FGGrCOS8QK');
+    : ((state.hackathonConfig && state.hackathonConfig.turnstileSiteKey) || '0x4AAAAAAGeQ0mqifJUEwxR7');
 
   const renderWidget = () => {
     if (window.turnstile && typeof window.turnstile.render === 'function') {
@@ -105,6 +105,7 @@ function initTurnstile() {
       try {
         turnstileWidgetId = window.turnstile.render('#cf-turnstile-container', {
           sitekey: siteKey,
+          action: 'send-otp',
           theme: 'dark',
           size: 'flexible',
           callback: function (token) {

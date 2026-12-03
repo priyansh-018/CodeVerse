@@ -156,8 +156,7 @@ CodeVerse 2.0/
 ├── db.js                            # Supabase PostgreSQL data access layer & SQLite sync
 ├── mailer.js                        # Google Apps Script + Nodemailer SMTP transactional emailer
 ├── excelExport.js                   # Multi-sheet styled ExcelJS workbook generator
-├── migrate_database.js              # Data migration & snapshot backup utility
-├── schema_migration_clean_final.sql # Production Supabase tables & RLS policies
+├── schema.sql                       # Production Supabase PostgreSQL tables, indexes & RLS policies
 ├── package.json                     # Dependencies and runtime scripts
 └── public/                          # Static frontend assets
     ├── index.html                   # Event landing page, schedule, FAQ, Track & Edit modals
@@ -173,7 +172,7 @@ CodeVerse 2.0/
 
 ### 1. Prerequisites
 - **Node.js** `v18+` (tested on `v24.13.0`)
-- **Supabase** project with the 6 tables from [`schema_migration_clean_final.sql`](schema_migration_clean_final.sql) and a public Storage bucket named `receipts`
+- **Supabase** project with the 6 tables from [`schema.sql`](schema.sql) and a public Storage bucket named `receipts`
 
 ### 2. Installation
 ```bash
